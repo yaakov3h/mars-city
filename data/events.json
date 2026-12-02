@@ -942,6 +942,45 @@
     "he": "בית סבתא: בית ענק וקיטשי בסגנון בית של סבתא, עם קירות של טפטים בדוגמאות שונות של מטוסים, וילונות תחרה, גג מרוצף בצבעי ורוד וטורקיז וחישוקי רקמה ענקיים. הוא עומד בעולם כוכבי הסיפורים, לצד מגדל המדף, ומחובר אליו בשביל. הכל מעל הקרקע, באור היום התמידי של העיר",
     "en": "The Granny House: a huge kitsch house in the style of a grandmother's home, with wallpaper walls in many aircraft patterns, lace curtains, a pink and teal tiled roof and giant embroidery hoops. It stands in the Story Stars world beside the Shelf Tower, linked by a path. Fully above ground, in the city's permanent daylight"
    }
+  },
+  {
+   "id": "cat-beacon-20261202",
+   "kind": "concept_milestone",
+   "category": "PERSONAL_PROJECTS",
+   "subcategory": "MASCOT",
+   "complexity": 2,
+   "importance": 2,
+   "occurredAt": "2026-12-02T23:00:00+02:00",
+   "summary": {
+    "he": "משואת החתול והלוויין: מגדל מונומנטלי גבוה בגוני סגול ועליו חתול ענק שהזנב שלו מסתלסל לסימן @ זוהר. לוויין מקיף אותו על טבעת מסלול, שני שביטים חולפים בגבהים שונים וכוכבים קטנים מרחפים סביב. הוא עומד בקצה המזרחי של העיר, ליד בית סבתא וקפה חמצן, והכל מעל הקרקע, באור היום התמידי של העיר",
+    "en": "The Cat and Satellite Beacon: a tall monument tower in shades of purple topped by a giant cat whose tail curls into a glowing @ sign. A satellite circles it on an orbit ring, two comets pass at different heights and small stars drift around it. It stands at the eastern edge of the city beside the Granny House and the Oxygen Cafe, fully above ground in the city's permanent daylight"
+   }
+  },
+  {
+   "id": "arcade-cat-20261202",
+   "kind": "concept_milestone",
+   "category": "TECHNOLOGY",
+   "subcategory": "MASCOT",
+   "complexity": 2,
+   "importance": 2,
+   "occurredAt": "2026-12-02T23:30:00+02:00",
+   "summary": {
+    "he": "ארון המשחקים של החתול: ארון ארקייד ענק בסגנון מונומנט עם מסך פיקסלים של חתול, אוזני חתול למעלה, זנב כבל מסולסל, ג'ויסטיק וכפתורים צבעוניים. מטבעות וחייזרים קטנים מרחפים סביבו. הוא עומד בקצה המזרחי של העיר ליד משואת החתול והלוויין, והכל מעל הקרקע, באור היום התמידי של העיר",
+    "en": "The Arcade Cat Cabinet: a giant monument-scale arcade machine with a pixel-cat screen, cat ears on top, a coiled cable tail, a joystick and colorful buttons. Coins and small invaders float around it. It stands at the eastern edge of the city beside the Cat and Satellite Beacon, fully above ground in the city's permanent daylight"
+   }
+  },
+  {
+   "id": "ribbon-bridge-20261202",
+   "kind": "concept_milestone",
+   "category": "ENTERTAINMENT",
+   "subcategory": "MASCOT",
+   "complexity": 2,
+   "importance": 2,
+   "occurredAt": "2026-12-02T23:50:00+02:00",
+   "summary": {
+    "he": "גשר סרט הקשת: גשר סרטים בשבעה צבעי קשת שעולה מרובע אחד מעל שער קשת גבוה ויורד אל רחבת המונולית, עם סרטים מתנופפים מראש השער, שמש זוהרת וכוכבים קטנים. הוא מחבר את שני הצדדים של העיר, והכל מעל הקרקע, באור היום התמידי של העיר",
+    "en": "The Rainbow Ribbon Bridge: a seven-band rainbow ribbon bridge rising from one pad over a tall rainbow gate and down to the monolith plaza, with waving ribbons streaming from the gate top, a glowing sun and small stars. It links two sides of the city, fully above ground in the city's permanent daylight"
+   }
   }
  ]
 }

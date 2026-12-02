@@ -1,9 +1,9 @@
 {
  "schemaVersion": 1,
  "mode": "live",
- "revision": 67,
+ "revision": 70,
  "foundedAt": "2026-09-30T01:22:49+03:00",
- "lastUpdated": "2026-11-26T21:00:00+02:00",
+ "lastUpdated": "2026-12-02T23:50:00+02:00",
  "totalQuestions": 40,
  "districts": [
   {
@@ -463,6 +463,54 @@
      "q": 6,
      "r": 0,
      "foundedAt": "2026-11-26T21:00:00+02:00"
+    }
+   ]
+  },
+  {
+   "id": "district-cat-beacon-20261202",
+   "category": "PERSONAL_PROJECTS",
+   "q": 6,
+   "r": -1,
+   "demand": 1,
+   "questionCount": 0,
+   "foundedAt": "2026-12-02T23:00:00+02:00",
+   "plots": [
+    {
+     "q": 6,
+     "r": -1,
+     "foundedAt": "2026-12-02T23:00:00+02:00"
+    }
+   ]
+  },
+  {
+   "id": "district-arcade-cat-20261202",
+   "category": "TECHNOLOGY",
+   "q": 6,
+   "r": 1,
+   "demand": 1,
+   "questionCount": 0,
+   "foundedAt": "2026-12-02T23:30:00+02:00",
+   "plots": [
+    {
+     "q": 6,
+     "r": 1,
+     "foundedAt": "2026-12-02T23:30:00+02:00"
+    }
+   ]
+  },
+  {
+   "id": "district-ribbon-bridge-20261202",
+   "category": "ENTERTAINMENT",
+   "q": 2,
+   "r": 0,
+   "demand": 1,
+   "questionCount": 0,
+   "foundedAt": "2026-12-02T23:50:00+02:00",
+   "plots": [
+    {
+     "q": 2,
+     "r": 0,
+     "foundedAt": "2026-12-02T23:50:00+02:00"
     }
    ]
   }
@@ -1869,6 +1917,72 @@
    "questionCount": 0,
    "createdAt": "2026-11-26T21:00:00+02:00",
    "lastUpdated": "2026-11-26T21:00:00+02:00"
+  },
+  {
+   "id": "b-cat-beacon-20261202",
+   "districtId": "district-cat-beacon-20261202",
+   "name": {
+    "he": "משואת החתול והלוויין",
+    "en": "The Cat and Satellite Beacon"
+   },
+   "subcategory": "MASCOT",
+   "q": 0,
+   "r": 0,
+   "plot": {
+    "q": 6,
+    "r": -1
+   },
+   "height": 42,
+   "width": 5,
+   "complexity": 2,
+   "activity": 1,
+   "questionCount": 0,
+   "createdAt": "2026-12-02T23:00:00+02:00",
+   "lastUpdated": "2026-12-02T23:00:00+02:00"
+  },
+  {
+   "id": "b-arcade-cat-20261202",
+   "districtId": "district-arcade-cat-20261202",
+   "name": {
+    "he": "ארון המשחקים של החתול",
+    "en": "The Arcade Cat Cabinet"
+   },
+   "subcategory": "MASCOT",
+   "q": 0,
+   "r": 0,
+   "plot": {
+    "q": 6,
+    "r": 1
+   },
+   "height": 38,
+   "width": 5,
+   "complexity": 2,
+   "activity": 1,
+   "questionCount": 0,
+   "createdAt": "2026-12-02T23:30:00+02:00",
+   "lastUpdated": "2026-12-02T23:30:00+02:00"
+  },
+  {
+   "id": "b-ribbon-bridge-20261202",
+   "districtId": "district-ribbon-bridge-20261202",
+   "name": {
+    "he": "גשר סרט הקשת",
+    "en": "The Rainbow Ribbon Bridge"
+   },
+   "subcategory": "MASCOT",
+   "q": 0,
+   "r": 0,
+   "plot": {
+    "q": 2,
+    "r": 0
+   },
+   "height": 36,
+   "width": 5,
+   "complexity": 2,
+   "activity": 1,
+   "questionCount": 0,
+   "createdAt": "2026-12-02T23:50:00+02:00",
+   "lastUpdated": "2026-12-02T23:50:00+02:00"
   }
  ],
  "creatures": [],
