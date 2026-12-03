@@ -61,6 +61,6 @@ it('ledger entry describes the above-ground birthday tower beside the monolith, 
  expect(ev.summary.he).toContain('מגדל יום ההולדת');expect(ev.summary.he).toContain('מעל הקרקע');expect(ev.summary.he).toContain('מונולית יום ההולדת');
  expect(ev.summary.en).toContain('above ground');expect(ev.summary.he).toContain(BIRTHDAY_TOWER_GREETING);
  expect(ev.summary.he+ev.summary.en).not.toMatch(/\bגיל\b|years old|\b\d{2}(th| שנה)/);
- expect(state.revision).toBe(70);
- expect(state.buildings.at(-8)!.id).toBe(BIRTHDAY_TOWER_ID);expect(events.events.at(-8)!.id).toBe('birthday-tower-20261111');
+ expect(state.revision).toBe(71);
+ expect(state.buildings.at(-9)!.id).toBe(BIRTHDAY_TOWER_ID);expect(events.events.at(-9)!.id).toBe('birthday-tower-20261111');
 });
