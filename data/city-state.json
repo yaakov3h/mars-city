@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
  "mode": "live",
- "revision": 71,
+ "revision": 72,
  "foundedAt": "2026-09-30T01:22:49+03:00",
  "lastUpdated": "2026-12-03T06:00:00+02:00",
  "totalQuestions": 40,
@@ -529,6 +529,22 @@
      "foundedAt": "2026-12-03T06:00:00+02:00"
     }
    ]
+  },
+  {
+   "id": "district-sky-gondola-20261206",
+   "category": "PERSONAL_PROJECTS",
+   "q": 3,
+   "r": 5,
+   "demand": 1,
+   "questionCount": 0,
+   "foundedAt": "2026-12-06T15:00:00+02:00",
+   "plots": [
+    {
+     "q": 3,
+     "r": 5,
+     "foundedAt": "2026-12-06T15:00:00+02:00"
+    }
+   ]
   }
  ],
  "buildings": [
@@ -536,7 +552,7 @@
    "id": "b-genesis-20260930",
    "districtId": "district-genesis-20260930",
    "name": {
-    "he": "\u05d4\u05e7\u05de\u05ea MARS CITY",
+    "he": "הקמת MARS CITY",
     "en": "Founding of MARS CITY"
    },
    "subcategory": "AI_AGENTS",
@@ -554,7 +570,7 @@
    "id": "b-codesign-20260930",
    "districtId": "district-codesign-20260930",
    "name": {
-    "he": "\u05d0\u05d8\u05dc\u05d9\u05d9\u05d4 \u05d4\u05e2\u05d5\u05dc\u05de\u05d5\u05ea",
+    "he": "אטלייה העולמות",
     "en": "Worlds Atelier"
    },
    "subcategory": "LIVING_3D_WORLD_DESIGN",
@@ -576,7 +592,7 @@
    "id": "b-bank-regulation-20260930",
    "districtId": "district-bank-regulation-20260930",
    "name": {
-    "he": "\u05de\u05e6\u05d5\u05d3\u05ea \u05d4\u05d0\u05e1\u05d3\u05e8\u05d4",
+    "he": "מצודת האסדרה",
     "en": "Regulation Citadel"
    },
    "subcategory": "BANKING_REGULATION",
@@ -594,7 +610,7 @@
    "id": "b-cat-rhythm-20260930",
    "districtId": "district-cat-rhythm-20260930",
    "name": {
-    "he": "\u05d1\u05d9\u05ea \u05d4\u05d7\u05ea\u05d5\u05dc\u05d9\u05dd",
+    "he": "בית החתולים",
     "en": "The Cat House"
    },
    "subcategory": "DAILY_CARE_AND_CURIOSITY",
@@ -612,7 +628,7 @@
    "id": "b-transit-layers-20260930",
    "districtId": "district-transit-layers-20260930",
    "name": {
-    "he": "\u05e6\u05d5\u05de\u05ea \u05d4\u05e9\u05db\u05d1\u05d5\u05ea",
+    "he": "צומת השכבות",
     "en": "Layers Junction"
    },
    "subcategory": "LAYERED_CITY_CIRCULATION",
@@ -630,7 +646,7 @@
    "id": "b-images-20260930",
    "districtId": "district-codesign-20260930",
    "name": {
-    "he": "\u05e1\u05d3\u05e0\u05ea \u05d4\u05d3\u05d9\u05de\u05d5\u05d9\u05d9\u05dd",
+    "he": "סדנת הדימויים",
     "en": "The Imagery Studio"
    },
    "subcategory": "IMAGE_MAKING_EXPERIMENTS",
@@ -652,7 +668,7 @@
    "id": "b-money-map-20261001",
    "districtId": "district-bank-regulation-20260930",
    "name": {
-    "he": "\u05de\u05d9\u05e4\u05d5\u05d9 \u05e4\u05d9\u05e0\u05e0\u05e1\u05d9 \u05e9\u05e0\u05ea\u05d9: \u05e1\u05e7\u05d9\u05e8\u05d4 \u05de\u05e1\u05d5\u05d3\u05e8\u05ea \u05e9\u05dc \u05d4\u05d5\u05e6\u05d0\u05d5\u05ea, \u05d4\u05db\u05e0\u05e1\u05d5\u05ea \u05d5\u05d7\u05d9\u05e1\u05db\u05d5\u05df",
+    "he": "מיפוי פיננסי שנתי: סקירה מסודרת של הוצאות, הכנסות וחיסכון",
     "en": "A structured annual map of spending, income and savings"
    },
    "subcategory": "PERSONAL_FINANCE_MAPPING",
@@ -674,7 +690,7 @@
    "id": "b-claim-airplane-20261001",
    "districtId": "district-bank-regulation-20260930",
    "name": {
-    "he": "\u05e4\u05e0\u05d9\u05d9\u05d4 \u05de\u05e1\u05d5\u05d3\u05e8\u05ea \u05dc\u05e7\u05d1\u05dc\u05ea \u05e4\u05d9\u05e6\u05d5\u05d9 \u05de\u05d2\u05d5\u05e8\u05dd \u05de\u05e1\u05d7\u05e8\u05d9",
+    "he": "פנייה מסודרת לקבלת פיצוי מגורם מסחרי",
     "en": "A structured request for compensation from a commercial party"
    },
    "subcategory": "CONSUMER_CLAIM",
@@ -696,7 +712,7 @@
    "id": "b-academic-recognition-20261001",
    "districtId": "district-academic-recognition-20261001",
    "name": {
-    "he": "\u05d1\u05d9\u05e8\u05d5\u05e8 \u05d4\u05db\u05e8\u05d4 \u05d0\u05e7\u05d3\u05de\u05d9\u05ea \u05d1\u05ea\u05d0\u05e8\u05d9\u05dd",
+    "he": "בירור הכרה אקדמית בתארים",
     "en": "Clarifying academic recognition of degrees"
    },
    "subcategory": "ACADEMIC_RECOGNITION",
@@ -714,7 +730,7 @@
    "id": "b-game-concept-20261001",
    "districtId": "district-codesign-20260930",
    "name": {
-    "he": "\u05dc\u05d9\u05d3\u05ea \u05e7\u05d5\u05e0\u05e1\u05e4\u05d8 \u05de\u05e9\u05d7\u05e7 \u05d7\u05d3\u05e9",
+    "he": "לידת קונספט משחק חדש",
     "en": "Birth of a new game concept"
    },
    "subcategory": "GAME_CONCEPT_BIRTH",
@@ -736,7 +752,7 @@
    "id": "b-strata-spire-20261002",
    "districtId": "district-transit-layers-20260930",
    "name": {
-    "he": "\u05d7\u05d5\u05d3 \u05d4\u05e9\u05db\u05d1\u05d5\u05ea",
+    "he": "חוד השכבות",
     "en": "Strata Spire"
    },
    "subcategory": "STRATA_SPIRE",
@@ -758,7 +774,7 @@
    "id": "b-search-building-20261002",
    "districtId": "district-academic-recognition-20261001",
    "name": {
-    "he": "\u05d1\u05e0\u05d9\u05d9\u05df \u05d4\u05d7\u05d9\u05e4\u05d5\u05e9",
+    "he": "בניין החיפוש",
     "en": "The Search Building"
    },
    "subcategory": "SEARCH_BUILDING",
@@ -780,7 +796,7 @@
    "id": "b-tools-shelf-20261003",
    "districtId": "district-genesis-20260930",
    "name": {
-    "he": "\u05de\u05d3\u05e3 \u05d4\u05db\u05dc\u05d9\u05dd",
+    "he": "מדף הכלים",
     "en": "The Tools Shelf"
    },
    "subcategory": "FREE_TOOLS_INDEX",
@@ -802,7 +818,7 @@
    "id": "b-tools-blog-20261004",
    "districtId": "district-tools-blog-20261004",
    "name": {
-    "he": "\u05de\u05d2\u05d6\u05d9\u05df \u05d4\u05db\u05dc\u05d9\u05dd",
+    "he": "מגזין הכלים",
     "en": "The Tools Magazine"
    },
    "subcategory": "TOOLS_REVIEW_BLOG_LAUNCH",
@@ -820,7 +836,7 @@
    "id": "b-exec-strategy-doc-20261005",
    "districtId": "district-exec-strategy-doc-20261005",
    "name": {
-    "he": "\u05de\u05e1\u05de\u05da \u05d0\u05e1\u05d8\u05e8\u05d8\u05d2\u05d9 \u05dc\u05de\u05e0\u05d4\u05dc\u05d9\u05dd",
+    "he": "מסמך אסטרטגי למנהלים",
     "en": "The Executive Strategy Brief"
    },
    "subcategory": "STRATEGY_DOC_REVIEW",
@@ -838,7 +854,7 @@
    "id": "b-financial-future-20261005",
    "districtId": "district-bank-regulation-20260930",
    "name": {
-    "he": "\u05d1\u05d3\u05d9\u05e7\u05ea \u05e2\u05ea\u05d9\u05d3 \u05e4\u05d9\u05e0\u05e0\u05e1\u05d9",
+    "he": "בדיקת עתיד פיננסי",
     "en": "The Financial Horizon Check"
    },
    "subcategory": "FUTURE_PLANNING_CHECK",
@@ -860,7 +876,7 @@
    "id": "b-overseas-link-20261006",
    "districtId": "district-exec-strategy-doc-20261005",
    "name": {
-    "he": "\u05e7\u05e9\u05e8 \u05d7\u05d5\"\u05dc",
+    "he": "קשר חו\"ל",
     "en": "The Overseas Link"
    },
    "subcategory": "OVERSEAS_COORDINATION",
@@ -882,7 +898,7 @@
    "id": "b-travel-hub-20261006",
    "districtId": "district-exec-strategy-doc-20261005",
    "name": {
-    "he": "\u05de\u05e8\u05db\u05d6 \u05ea\u05d9\u05d0\u05d5\u05dd \u05de\u05e1\u05e2\u05d5\u05ea",
+    "he": "מרכז תיאום מסעות",
     "en": "The Travel Coordination Hub"
    },
    "subcategory": "TRAVEL_COORDINATION",
@@ -904,7 +920,7 @@
    "id": "b-inquiry-desk-20261006",
    "districtId": "district-exec-strategy-doc-20261005",
    "name": {
-    "he": "\u05e9\u05d5\u05dc\u05d7\u05df \u05e4\u05e0\u05d9\u05d9\u05d4 \u05d5\u05de\u05e2\u05e7\u05d1",
+    "he": "שולחן פנייה ומעקב",
     "en": "The Inquiry Desk"
    },
    "subcategory": "INQUIRY_FOLLOWUP",
@@ -926,7 +942,7 @@
    "id": "b-journey-academy-20261007",
    "districtId": "district-exec-strategy-doc-20261005",
    "name": {
-    "he": "\u05d0\u05e7\u05d3\u05de\u05d9\u05d9\u05ea \u05d4\u05de\u05e1\u05e2",
+    "he": "אקדמיית המסע",
     "en": "Journey Academy"
    },
    "subcategory": "INTERACTIVE_LEARNING",
@@ -948,7 +964,7 @@
    "id": "b-agent-lab-20261007",
    "districtId": "district-genesis-20260930",
    "name": {
-    "he": "\u05de\u05e2\u05d1\u05d3\u05ea \u05d4\u05e1\u05d5\u05db\u05e0\u05d9\u05dd",
+    "he": "מעבדת הסוכנים",
     "en": "Agent Laboratory"
    },
    "subcategory": "AGENT_SETUP",
@@ -970,7 +986,7 @@
    "id": "b-preparation-house-20261010",
    "districtId": "district-exec-strategy-doc-20261005",
    "name": {
-    "he": "\u05d1\u05d9\u05ea \u05d4\u05d4\u05db\u05e0\u05d4",
+    "he": "בית ההכנה",
     "en": "Preparation House"
    },
    "subcategory": "PERSONALIZED_PREPARATION_TOOL",
@@ -992,7 +1008,7 @@
    "id": "b-presence-house-20261010",
    "districtId": "district-tools-blog-20261004",
    "name": {
-    "he": "\u05d1\u05d9\u05ea \u05d4\u05e0\u05d5\u05db\u05d7\u05d5\u05ea",
+    "he": "בית הנוכחות",
     "en": "Presence House"
    },
    "subcategory": "SOCIAL_CONTENT_STUDIO",
@@ -1014,7 +1030,7 @@
    "id": "b-opening-house-20261011",
    "districtId": "district-codesign-20260930",
    "name": {
-    "he": "\u05d1\u05d9\u05ea \u05d4\u05e4\u05ea\u05d9\u05d7\u05d4",
+    "he": "בית הפתיחה",
     "en": "Opening House"
    },
    "subcategory": "INTERACTIVE_INVITATION",
@@ -1036,7 +1052,7 @@
    "id": "b-view-house-20261012",
    "districtId": "district-exec-strategy-doc-20261005",
    "name": {
-    "he": "\u05d1\u05d9\u05ea \u05d4\u05de\u05d1\u05d8",
+    "he": "בית המבט",
     "en": "View House"
    },
    "subcategory": "CURRENT_STATUS_DASHBOARD",
@@ -1058,7 +1074,7 @@
    "id": "b-spatial-lab-20261012",
    "districtId": "district-genesis-20260930",
    "name": {
-    "he": "\u05de\u05e2\u05d1\u05d3\u05ea \u05d4\u05de\u05e8\u05d7\u05d1",
+    "he": "מעבדת המרחב",
     "en": "Spatial Laboratory"
    },
    "subcategory": "IMAGE_TO_3D_EXPERIMENT",
@@ -1080,7 +1096,7 @@
    "id": "b-professions-observatory-20261013",
    "districtId": "district-exec-strategy-doc-20261005",
    "name": {
-    "he": "\u05de\u05e6\u05e4\u05d4 \u05d4\u05de\u05e7\u05e6\u05d5\u05e2\u05d5\u05ea",
+    "he": "מצפה המקצועות",
     "en": "Professions Observatory"
    },
    "subcategory": "ENGINEERING_LABOR_MARKET",
@@ -1102,7 +1118,7 @@
    "id": "b-frequency-island-20261013",
    "districtId": "district-genesis-20260930",
    "name": {
-    "he": "\u05d0\u05d9 \u05d4\u05ea\u05d3\u05e8\u05d9\u05dd",
+    "he": "אי התדרים",
     "en": "Frequency Island"
    },
    "subcategory": "RADIO_STATION_INTERFACE",
@@ -1124,7 +1140,7 @@
    "id": "b-scale-house-20261014",
    "districtId": "district-academic-recognition-20261001",
    "name": {
-    "he": "\u05d1\u05d9\u05ea \u05d4\u05de\u05d9\u05d3\u05d5\u05ea",
+    "he": "בית המידות",
     "en": "Scale House"
    },
    "subcategory": "INTERACTIVE_SCALE_COMPARISON",
@@ -1146,7 +1162,7 @@
    "id": "b-tutorial-workshop-20261014",
    "districtId": "district-codesign-20260930",
    "name": {
-    "he": "\u05e1\u05d3\u05e0\u05ea \u05d4\u05d4\u05d3\u05e8\u05db\u05d4",
+    "he": "סדנת ההדרכה",
     "en": "Tutorial Workshop"
    },
    "subcategory": "DATA_TUTORIAL_VIDEO_SERIES",
@@ -1168,7 +1184,7 @@
    "id": "b-premiere-cinema-20261015",
    "districtId": "district-codesign-20260930",
    "name": {
-    "he": "\u05e7\u05d5\u05dc\u05e0\u05d5\u05e2 \u05d4\u05d1\u05db\u05d5\u05e8\u05d4",
+    "he": "קולנוע הבכורה",
     "en": "Premiere Cinema"
    },
    "subcategory": "FIRST_SHORT_FILM",
@@ -1190,7 +1206,7 @@
    "id": "b-links-house-20261015",
    "districtId": "district-codesign-20260930",
    "name": {
-    "he": "\u05d1\u05d9\u05ea \u05d4\u05e7\u05d9\u05e9\u05d5\u05e8\u05d9\u05dd",
+    "he": "בית הקישורים",
     "en": "House of Connections"
    },
    "subcategory": "ASSOCIATIVE_WRITING",
@@ -1212,7 +1228,7 @@
    "id": "b-launch-house-20261015",
    "districtId": "district-genesis-20260930",
    "name": {
-    "he": "\u05d1\u05d9\u05ea \u05d4\u05e2\u05dc\u05d9\u05d9\u05d4 \u05dc\u05d0\u05d5\u05d5\u05d9\u05e8",
+    "he": "בית העלייה לאוויר",
     "en": "Publishing House"
    },
    "subcategory": "STATIC_SITE_PUBLISHING",
@@ -1234,7 +1250,7 @@
    "id": "b-planning-house-20261017",
    "districtId": "district-genesis-20260930",
    "name": {
-    "he": "\u05d1\u05d9\u05ea \u05ea\u05db\u05e0\u05d5\u05df \u05d4\u05e2\u05e8\u05d9\u05dd",
+    "he": "בית תכנון הערים",
     "en": "City Planning House"
    },
    "subcategory": "CITY_BUILDING_SIMULATION",
@@ -1256,7 +1272,7 @@
    "id": "b-sounds-house-20261017",
    "districtId": "district-codesign-20260930",
    "name": {
-    "he": "\u05d1\u05d9\u05ea \u05d4\u05e6\u05dc\u05d9\u05dc\u05d9\u05dd",
+    "he": "בית הצלילים",
     "en": "House of Sounds"
    },
    "subcategory": "SOUNDBOARD_WEB_APP",
@@ -1278,7 +1294,7 @@
    "id": "b-monuments-avenue-20261018",
    "districtId": "district-academic-recognition-20261001",
    "name": {
-    "he": "\u05d1\u05d9\u05ea \u05d4\u05d0\u05e0\u05d3\u05e8\u05d8\u05d0\u05d5\u05ea",
+    "he": "בית האנדרטאות",
     "en": "Monument Avenue House"
    },
    "subcategory": "SCIENCE_MONUMENT_COLLECTION",
@@ -1300,7 +1316,7 @@
    "id": "b-tesla-storm-20261018",
    "districtId": "district-transit-layers-20260930",
    "name": {
-    "he": "\u05d1\u05d9\u05ea \u05e1\u05d5\u05e4\u05d5\u05ea \u05d8\u05e1\u05dc\u05d4",
+    "he": "בית סופות טסלה",
     "en": "Tesla Storm House"
    },
    "subcategory": "STATIC_STORM_DEFENSE_SIMULATION",
@@ -1322,7 +1338,7 @@
    "id": "b-civic-assembly-20261019",
    "districtId": "district-bank-regulation-20260930",
    "name": {
-    "he": "\u05d1\u05d9\u05ea \u05d4\u05d0\u05e1\u05d9\u05e4\u05d4 \u05d4\u05d0\u05d6\u05e8\u05d7\u05d9\u05ea",
+    "he": "בית האסיפה האזרחית",
     "en": "Civic Assembly House"
    },
    "subcategory": "CIVIC_ASSEMBLY_AND_VOTING",
@@ -1344,7 +1360,7 @@
    "id": "b-explainer-studio-20261024",
    "districtId": "district-genesis-20260930",
    "name": {
-    "he": "\u05e1\u05d8\u05d5\u05d3\u05d9\u05d5 \u05d4\u05d4\u05e1\u05d1\u05e8",
+    "he": "סטודיו ההסבר",
     "en": "Explainer Studio"
    },
    "subcategory": "STEP_BY_STEP_EXPLANATION",
@@ -1366,7 +1382,7 @@
    "id": "b-knowledge-tree-20261026",
    "districtId": "district-genesis-20260930",
    "name": {
-    "he": "\u05e2\u05e5 \u05d4\u05d9\u05d3\u05e2",
+    "he": "עץ הידע",
     "en": "Knowledge Tree"
    },
    "subcategory": "AI_AGENTS",
@@ -1388,7 +1404,7 @@
    "id": "b-backup-vault-20261026",
    "districtId": "district-genesis-20260930",
    "name": {
-    "he": "\u05d0\u05e8\u05db\u05d9\u05d5\u05df \u05d4\u05d2\u05d9\u05d1\u05d5\u05d9\u05d9\u05dd",
+    "he": "ארכיון הגיבויים",
     "en": "Backup Vault"
    },
    "subcategory": "BACKUP_AND_RESTORE",
@@ -1410,7 +1426,7 @@
    "id": "b-cat-house-20261026",
    "districtId": "district-codesign-20260930",
    "name": {
-    "he": "\u05d1\u05d9\u05ea \u05d4\u05d7\u05ea\u05d5\u05dc\u05d9\u05dd",
+    "he": "בית החתולים",
     "en": "Cat Scratching Tower"
    },
    "subcategory": "PLAYFUL_HINT",
@@ -1432,7 +1448,7 @@
    "id": "b-dream-archive-20261027",
    "districtId": "district-genesis-20260930",
    "name": {
-    "he": "\u05d0\u05e8\u05db\u05d9\u05d5\u05df \u05d4\u05d7\u05dc\u05d5\u05de\u05d5\u05ea \u05e9\u05dc \u05de\u05d0\u05d3\u05d9\u05dd",
+    "he": "ארכיון החלומות של מאדים",
     "en": "Mars Dream Archive"
    },
    "subcategory": "AI_AGENTS",
@@ -1454,7 +1470,7 @@
    "id": "b-three-tails-20261101",
    "districtId": "district-genesis-20260930",
    "name": {
-    "he": "\u05e9\u05dc\u05d5\u05e9\u05ea \u05d4\u05d6\u05e0\u05d1\u05d5\u05ea",
+    "he": "שלושת הזנבות",
     "en": "Three Tails"
    },
    "subcategory": "AI_AGENTS",
@@ -1476,7 +1492,7 @@
    "id": "b-version-atlas-20261027",
    "districtId": "district-genesis-20260930",
    "name": {
-    "he": "\u05d0\u05d8\u05dc\u05e1 \u05d4\u05d2\u05e8\u05e1\u05d0\u05d5\u05ea",
+    "he": "אטלס הגרסאות",
     "en": "Version Atlas"
    },
    "subcategory": "APPS_AND_VERSIONS",
@@ -1498,7 +1514,7 @@
    "id": "b-galileo-ramp-20261103",
    "districtId": "district-genesis-20260930",
    "name": {
-    "he": "\u05de\u05e6\u05e4\u05d4 \u05d4\u05de\u05d3\u05e8\u05d5\u05df",
+    "he": "מצפה המדרון",
     "en": "Galileo Ramp Observatory"
    },
    "subcategory": "PHYSICS_LABS",
@@ -1520,7 +1536,7 @@
    "id": "b-builders-accord-20261104",
    "districtId": "district-genesis-20260930",
    "name": {
-    "he": "\u05d0\u05de\u05e0\u05ea \u05d4\u05d1\u05d5\u05e0\u05d9\u05dd",
+    "he": "אמנת הבונים",
     "en": "The Builders' Accord"
    },
    "subcategory": "AI_AGENTS",
@@ -1542,7 +1558,7 @@
    "id": "b-motif-knowledge-20261106",
    "districtId": "district-motif-quarter-20261106",
    "name": {
-    "he": "\u05d1\u05d9\u05ea \u05d9\u05d3\u05e2 \u05d5\u05dc\u05de\u05d9\u05d3\u05d4",
+    "he": "בית ידע ולמידה",
     "en": "House of Knowledge & Learning"
    },
    "subcategory": "MOTIF_QUARTER",
@@ -1564,7 +1580,7 @@
    "id": "b-motif-screen-sound-20261106",
    "districtId": "district-motif-quarter-20261106",
    "name": {
-    "he": "\u05d1\u05d9\u05ea \u05de\u05e1\u05da \u05d5\u05e6\u05dc\u05d9\u05dc",
+    "he": "בית מסך וצליל",
     "en": "House of Screen & Sound"
    },
    "subcategory": "MOTIF_QUARTER",
@@ -1586,7 +1602,7 @@
    "id": "b-motif-memory-story-20261106",
    "districtId": "district-motif-quarter-20261106",
    "name": {
-    "he": "\u05d1\u05d9\u05ea \u05d6\u05d9\u05db\u05e8\u05d5\u05df \u05d5\u05e1\u05d9\u05e4\u05d5\u05e8",
+    "he": "בית זיכרון וסיפור",
     "en": "House of Memory & Story"
    },
    "subcategory": "MOTIF_QUARTER",
@@ -1608,7 +1624,7 @@
    "id": "b-motif-journey-horizon-20261106",
    "districtId": "district-motif-quarter-20261106",
    "name": {
-    "he": "\u05d1\u05d9\u05ea \u05de\u05e1\u05e2 \u05d5\u05d0\u05d5\u05e4\u05e7",
+    "he": "בית מסע ואופק",
     "en": "House of Journey & Horizon"
    },
    "subcategory": "MOTIF_QUARTER",
@@ -1630,7 +1646,7 @@
    "id": "b-motif-workshops-tools-20261106",
    "districtId": "district-motif-quarter-20261106",
    "name": {
-    "he": "\u05d1\u05d9\u05ea \u05e1\u05d3\u05e0\u05d0\u05d5\u05ea \u05d5\u05db\u05dc\u05d9\u05dd",
+    "he": "בית סדנאות וכלים",
     "en": "House of Workshops & Tools"
    },
    "subcategory": "MOTIF_QUARTER",
@@ -1652,7 +1668,7 @@
    "id": "b-motif-city-community-20261106",
    "districtId": "district-motif-quarter-20261106",
    "name": {
-    "he": "\u05d1\u05d9\u05ea \u05e2\u05d9\u05e8 \u05d5\u05e7\u05d4\u05d9\u05dc\u05d4",
+    "he": "בית עיר וקהילה",
     "en": "House of City & Community"
    },
    "subcategory": "MOTIF_QUARTER",
@@ -1674,7 +1690,7 @@
    "id": "b-motif-strategy-work-20261106",
    "districtId": "district-motif-quarter-20261106",
    "name": {
-    "he": "\u05d1\u05d9\u05ea \u05d0\u05e1\u05d8\u05e8\u05d8\u05d2\u05d9\u05d4 \u05d5\u05e2\u05d1\u05d5\u05d3\u05d4",
+    "he": "בית אסטרטגיה ועבודה",
     "en": "House of Strategy & Work"
    },
    "subcategory": "MOTIF_QUARTER",
@@ -1696,7 +1712,7 @@
    "id": "b-motif-hearts-symbols-20261106",
    "districtId": "district-motif-quarter-20261106",
    "name": {
-    "he": "\u05d1\u05d9\u05ea \u05dc\u05d9\u05d1\u05d5\u05ea \u05d5\u05e1\u05de\u05dc\u05d9\u05dd",
+    "he": "בית ליבות וסמלים",
     "en": "House of Hearts & Symbols"
    },
    "subcategory": "MOTIF_QUARTER",
@@ -1718,7 +1734,7 @@
    "id": "b-motif-science-planning-20261106",
    "districtId": "district-motif-quarter-20261106",
    "name": {
-    "he": "\u05d1\u05d9\u05ea \u05de\u05d3\u05e2 \u05d5\u05ea\u05db\u05e0\u05d5\u05df",
+    "he": "בית מדע ותכנון",
     "en": "House of Science & Planning"
    },
    "subcategory": "MOTIF_QUARTER",
@@ -1740,7 +1756,7 @@
    "id": "b-second-lookout-20261106",
    "districtId": "district-academic-recognition-20261001",
    "name": {
-    "he": "\u05de\u05e6\u05e4\u05d4 \u05d4\u05de\u05d1\u05d8 \u05d4\u05e9\u05e0\u05d9",
+    "he": "מצפה המבט השני",
     "en": "The Second Lookout"
    },
    "subcategory": "SECOND_LOOK_REVIEW",
@@ -1762,7 +1778,7 @@
    "id": "b-orbit-tower-20261107",
    "districtId": "district-genesis-20260930",
    "name": {
-    "he": "\u05de\u05d2\u05d3\u05dc \u05d4\u05de\u05e1\u05dc\u05d5\u05dc",
+    "he": "מגדל המסלול",
     "en": "Orbit Tower"
    },
    "subcategory": "DESIGN_SYSTEMS",
@@ -1784,7 +1800,7 @@
    "id": "b-cat-treasury-20261107",
    "districtId": "district-genesis-20260930",
    "name": {
-    "he": "\u05e7\u05d5\u05e4\u05ea \u05d4\u05d7\u05ea\u05d5\u05dc\u05d9\u05dd",
+    "he": "קופת החתולים",
     "en": "Cat Treasury"
    },
    "subcategory": "PERSONAL_FINANCE",
@@ -1806,7 +1822,7 @@
    "id": "b-connection-gate-20261110",
    "districtId": "district-connection-gate-20261110",
    "name": {
-    "he": "\u05e9\u05e2\u05e8 \u05d4\u05e7\u05e9\u05e8",
+    "he": "שער הקשר",
     "en": "The Connection Gate"
    },
    "subcategory": "FAMILY_CONNECTION",
@@ -1828,7 +1844,7 @@
    "id": "b-birthday-tower-20261111",
    "districtId": "district-birthday-tower-20261111",
    "name": {
-    "he": "\u05de\u05d2\u05d3\u05dc \u05d9\u05d5\u05dd \u05d4\u05d4\u05d5\u05dc\u05d3\u05ea",
+    "he": "מגדל יום ההולדת",
     "en": "The Birthday Tower"
    },
    "subcategory": "BIRTHDAY",
@@ -1850,7 +1866,7 @@
    "id": "b-oxygen-cafe-20261118",
    "districtId": "district-oxygen-cafe-20261118",
    "name": {
-    "he": "\u05e7\u05e4\u05d4 \u05d7\u05de\u05e6\u05df",
+    "he": "קפה חמצן",
     "en": "The Oxygen Cafe"
    },
    "subcategory": "CAFE",
@@ -1872,7 +1888,7 @@
    "id": "b-story-stars-20261119",
    "districtId": "district-story-stars-20261119",
    "name": {
-    "he": "\u05db\u05d5\u05db\u05d1\u05d9 \u05d4\u05e1\u05d9\u05e4\u05d5\u05e8\u05d9\u05dd",
+    "he": "כוכבי הסיפורים",
     "en": "The Story Stars"
    },
    "subcategory": "STORIES",
@@ -1894,7 +1910,7 @@
    "id": "b-shelf-tower-20261126",
    "districtId": "district-story-stars-20261119",
    "name": {
-    "he": "\u05de\u05d2\u05d3\u05dc \u05d4\u05de\u05d3\u05e3",
+    "he": "מגדל המדף",
     "en": "The Shelf Tower"
    },
    "subcategory": "MEDIA_LIBRARY",
@@ -1916,7 +1932,7 @@
    "id": "b-granny-house-20261126",
    "districtId": "district-story-stars-20261119",
    "name": {
-    "he": "\u05d1\u05d9\u05ea \u05e1\u05d1\u05ea\u05d0",
+    "he": "בית סבתא",
     "en": "The Granny House"
    },
    "subcategory": "EMBROIDERY",
@@ -1938,7 +1954,7 @@
    "id": "b-cat-beacon-20261202",
    "districtId": "district-cat-beacon-20261202",
    "name": {
-    "he": "\u05de\u05e9\u05d5\u05d0\u05ea \u05d4\u05d7\u05ea\u05d5\u05dc \u05d5\u05d4\u05dc\u05d5\u05d5\u05d9\u05d9\u05df",
+    "he": "משואת החתול והלוויין",
     "en": "The Cat and Satellite Beacon"
    },
    "subcategory": "MASCOT",
@@ -1960,7 +1976,7 @@
    "id": "b-arcade-cat-20261202",
    "districtId": "district-arcade-cat-20261202",
    "name": {
-    "he": "\u05d0\u05e8\u05d5\u05df \u05d4\u05de\u05e9\u05d7\u05e7\u05d9\u05dd \u05e9\u05dc \u05d4\u05d7\u05ea\u05d5\u05dc",
+    "he": "ארון המשחקים של החתול",
     "en": "The Arcade Cat Cabinet"
    },
    "subcategory": "MASCOT",
@@ -1982,7 +1998,7 @@
    "id": "b-ribbon-bridge-20261202",
    "districtId": "district-ribbon-bridge-20261202",
    "name": {
-    "he": "\u05d2\u05e9\u05e8 \u05e1\u05e8\u05d8 \u05d4\u05e7\u05e9\u05ea",
+    "he": "גשר סרט הקשת",
     "en": "The Rainbow Ribbon Bridge"
    },
    "subcategory": "MASCOT",
@@ -2004,7 +2020,7 @@
    "id": "b-twin-castles-20261203",
    "districtId": "district-twin-castles-20261203",
    "name": {
-    "he": "\u05d4\u05d8\u05d9\u05e8\u05d5\u05ea \u05d4\u05ea\u05d0\u05d5\u05de\u05d5\u05ea",
+    "he": "הטירות התאומות",
     "en": "The Twin Castles"
    },
    "subcategory": "MASCOT",
@@ -2021,6 +2037,28 @@
    "questionCount": 0,
    "createdAt": "2026-12-03T06:00:00+02:00",
    "lastUpdated": "2026-12-03T06:00:00+02:00"
+  },
+  {
+   "id": "b-sky-gondola-20261206",
+   "districtId": "district-sky-gondola-20261206",
+   "name": {
+    "he": "רכבל השמים",
+    "en": "The Sky Gondola"
+   },
+   "subcategory": "MASCOT",
+   "q": 0,
+   "r": 0,
+   "plot": {
+    "q": 3,
+    "r": 5
+   },
+   "height": 45,
+   "width": 5,
+   "complexity": 2,
+   "activity": 1,
+   "questionCount": 0,
+   "createdAt": "2026-12-06T15:00:00+02:00",
+   "lastUpdated": "2026-12-06T15:00:00+02:00"
   }
  ],
  "creatures": [],
@@ -2029,7 +2067,7 @@
    "id": "l-genesis-core-20260930",
    "kind": "concept",
    "name": {
-    "he": "\u05dc\u05d9\u05d1\u05ea \u05d1\u05e8\u05d0\u05e9\u05d9\u05ea",
+    "he": "ליבת בראשית",
     "en": "The Genesis Core"
    },
    "q": 0,
@@ -2047,7 +2085,7 @@
    "id": "l-monument-1",
    "kind": "monument",
    "name": {
-    "he": "\u05d0\u05e0\u05d3\u05e8\u05d8\u05d4 \u05e8\u05d0\u05e9\u05d5\u05e0\u05d4",
+    "he": "אנדרטה ראשונה",
     "en": "First Monument"
    },
    "q": -2,
@@ -2059,7 +2097,7 @@
    "id": "l-joint-monument-20261024",
    "kind": "monument",
    "name": {
-    "he": "\u05d0\u05e0\u05d3\u05e8\u05d8\u05ea \u05d4\u05e9\u05d5\u05ea\u05e4\u05d5\u05ea",
+    "he": "אנדרטת השותפות",
     "en": "Partnership Monument"
    },
    "q": -4,
@@ -2077,7 +2115,7 @@
    "id": "l-birthday-monolith-20261106",
    "kind": "monument",
    "name": {
-    "he": "\u05de\u05d5\u05e0\u05d5\u05dc\u05d9\u05ea \u05d9\u05d5\u05dd \u05d4\u05d4\u05d5\u05dc\u05d3\u05ea",
+    "he": "מונולית יום ההולדת",
     "en": "The Birthday Monolith"
    },
    "q": 3,
@@ -2102,7 +2140,7 @@
    "id": "israel-sky-map-20261020",
    "kind": "map_table",
    "name": {
-    "he": "\u05e9\u05de\u05d9 \u05d9\u05e9\u05e8\u05d0\u05dc",
+    "he": "שמי ישראל",
     "en": "Israel Skies"
    },
    "plots": [
