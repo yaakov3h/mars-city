@@ -1007,6 +1007,19 @@
     "he": "רכבל השמים: מונומנט רכבל שסוגר את הרווח הארוך בין רובע המוטיבים לשער הקשר. פילון סולמי נחושתי גבוה נושא שני כבלים שקועים: אחד פונה מזרחה אל שער הקשר ואחד מערבה אל רובע המוטיבים. תאי רכבל צבעוניים נעים הלוך ושוב לאורך שני הכבלים, בכל תא חתול זעיר, נוריות מחרוזת לאורך הכבלים, דגלונים על הפילון וכוכב זוהר בפסגה. בתחנה ביתן כרטיסים קטן, ספסל עם חתולים ממתינים ושלטי כיוון לשני הקצוות. הכל מעל הקרקע, באור היום התמידי של העיר",
     "en": "The Sky Gondola: a cable-car monument closing the long gap between the motif quarter and the Connection Gate. A tall copper lattice pylon carries two sagging cables, one sweeping east toward the Connection Gate and one west toward the motif quarter. Colourful gondola cabins slide back and forth along both cables, each carrying a tiny cat, with string lights along the cables, bunting on the pylon and a glowing star beacon at the top. The station has a small ticket booth, a bench with waiting cats and direction signs to both ends. Fully above ground in the city's permanent daylight"
    }
+  },
+  {
+   "id": "math-lab-20261206",
+   "kind": "concept_milestone",
+   "category": "PERSONAL_PROJECTS",
+   "subcategory": "MASCOT",
+   "complexity": 5,
+   "importance": 4,
+   "occurredAt": "2026-12-06T20:30:00+02:00",
+   "summary": {
+    "he": "מעבדת המתמטיקה: הבניין הראשון בשכונת הלימודים. מגדל נטוי ולא סימטרי בשלוש קומות, אחת לכל רמת לימוד (3, 4 ו-5), בצבעי הרמות: טורקיז, כתום וסגול. סביבו פרבולה ענקית, מדרגות של סדרות, עקומת פעמון וגרף עמודות חי, משטח גל חי, וגם סרט מביוס ובקבוק קליין מסתובבים. בראש המגדל פאון מסתובב וחתולים גדולים על כל אלה. המגרש הסמוך נשאר פנוי להרחבת השכונה. הכל מעל הקרקע, באור היום התמידי של העיר",
+    "en": "The Math Lab: the first building of the learning quarter. A tilted, asymmetric three-storey tower, one storey per study level (3, 4 and 5), in turquoise, orange and purple. Around it a giant parabola, sequence stairs, a bell curve and a live bar chart, a live wave surface, and spinning Moebius and Klein shapes. A rotating polyhedron crowns the tower, with big cats on top of it all. The adjacent plot stays free for the quarter to grow. Everything above ground, in the city's permanent daylight."
+   }
   }
  ]
 }
