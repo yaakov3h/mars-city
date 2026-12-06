@@ -50,6 +50,6 @@ it('ledger entry is one Cat Beacon building, above ground, abstract',()=>{
  expect(ev.summary.he).toContain('משואת החתול והלוויין');expect(ev.summary.he).toContain('מעל הקרקע');
  expect(ev.summary.en).toContain('above ground');expect(ev.summary.en).toContain('Cat and Satellite Beacon');
  expect(events.events.filter(e=>e.id==='cat-beacon-20261202')).toHaveLength(1);
- expect(state.revision).toBe(71);
- expect(state.buildings.at(-4)!.id).toBe(CAT_BEACON_ID);expect(events.events.at(-4)!.id).toBe('cat-beacon-20261202');
+ expect(state.revision).toBe(72);
+ expect(state.buildings.at(-5)!.id).toBe(CAT_BEACON_ID);expect(events.events.at(-5)!.id).toBe('cat-beacon-20261202');
 });
