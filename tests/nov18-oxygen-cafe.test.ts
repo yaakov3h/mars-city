@@ -61,6 +61,6 @@ it('ledger entry describes the above-ground cafe in the family corner, sign incl
  expect(ev.occurredAt).toBe(state.buildings.find(here)!.createdAt);
  expect(ev.summary.he).toContain('קפה חמצן');expect(ev.summary.he).toContain('מעל הקרקע');expect(ev.summary.he).toContain('שער הקשר');
  expect(ev.summary.en).toContain('above ground');expect(ev.summary.he).toContain(OXYGEN_CAFE_SIGN);
- expect(state.revision).toBe(72);
- expect(state.buildings.at(-9)!.id).toBe(OXYGEN_CAFE_ID);expect(events.events.at(-9)!.id).toBe('oxygen-cafe-20261118');
+ expect(state.revision).toBe(73);
+ expect(state.buildings.at(-10)!.id).toBe(OXYGEN_CAFE_ID);expect(events.events.at(-10)!.id).toBe('oxygen-cafe-20261118');
 });

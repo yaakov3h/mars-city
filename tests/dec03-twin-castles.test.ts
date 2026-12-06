@@ -50,6 +50,6 @@ it('ledger entry is one Twin Castles building, above ground, abstract',()=>{
  expect(ev.summary.he).toContain('הטירות התאומות');expect(ev.summary.he).toContain('מעל הקרקע');
  expect(ev.summary.en).toContain('above ground');expect(ev.summary.en).toContain('Twin Castles');
  expect(events.events.filter(e=>e.id==='twin-castles-20261203')).toHaveLength(1);
- expect(state.revision).toBe(72);
- expect(state.buildings.at(-2)!.id).toBe(TWIN_CASTLES_ID);expect(events.events.at(-2)!.id).toBe('twin-castles-20261203');
+ expect(state.revision).toBe(73);
+ expect(state.buildings.at(-3)!.id).toBe(TWIN_CASTLES_ID);expect(events.events.at(-3)!.id).toBe('twin-castles-20261203');
 });
