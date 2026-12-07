@@ -1,9 +1,9 @@
 {
  "schemaVersion": 1,
  "mode": "live",
- "revision": 73,
+ "revision": 74,
  "foundedAt": "2026-09-30T01:22:49+03:00",
- "lastUpdated": "2026-12-06T20:30:00+02:00",
+ "lastUpdated": "2026-12-07T20:50:00+02:00",
  "totalQuestions": 40,
  "districts": [
   {
@@ -2169,7 +2169,7 @@
   }
  ],
  "mosaic": {
-  "tiles": 4,
+  "tiles": 5,
   "segmentCapacity": 7,
   "hexes": [
    {
