@@ -50,6 +50,6 @@ it('ledger entry is one Ribbon Bridge building, above ground, abstract',()=>{
  expect(ev.summary.he).toContain('גשר סרט הקשת');expect(ev.summary.he).toContain('מעל הקרקע');
  expect(ev.summary.en).toContain('above ground');expect(ev.summary.en).toContain('Rainbow Ribbon Bridge');
  expect(events.events.filter(e=>e.id==='ribbon-bridge-20261202')).toHaveLength(1);
- expect(state.revision).toBe(73);
+ expect(state.revision).toBe(74);
  expect(state.buildings.at(-4)!.id).toBe(RIBBON_BRIDGE_ID);expect(events.events.at(-4)!.id).toBe('ribbon-bridge-20261202');
 });

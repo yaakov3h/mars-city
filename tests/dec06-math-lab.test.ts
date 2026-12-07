@@ -52,6 +52,6 @@ it('ledger entry is one Math Lab building, above ground, abstract',()=>{
  expect(ev.summary.he).toContain('מעבדת המתמטיקה');expect(ev.summary.he).toContain('מעל הקרקע');
  expect(ev.summary.en).toContain('above ground');expect(ev.summary.en).toContain('Math Lab');
  expect(events.events.filter(e=>e.id==='math-lab-20261206')).toHaveLength(1);
- expect(state.revision).toBe(73);
+ expect(state.revision).toBe(74);
  expect(state.buildings.at(-1)!.id).toBe(MATH_LAB_ID);expect(events.events.at(-1)!.id).toBe('math-lab-20261206');
 });

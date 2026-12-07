@@ -50,6 +50,6 @@ it('ledger entry is one Sky Gondola building, above ground, abstract',()=>{
  expect(ev.summary.he).toContain('רכבל השמים');expect(ev.summary.he).toContain('מעל הקרקע');
  expect(ev.summary.en).toContain('above ground');expect(ev.summary.en).toContain('Sky Gondola');
  expect(events.events.filter(e=>e.id==='sky-gondola-20261206')).toHaveLength(1);
- expect(state.revision).toBe(73);
+ expect(state.revision).toBe(74);
  expect(state.buildings.at(-2)!.id).toBe(SKY_GONDOLA_ID);expect(events.events.at(-2)!.id).toBe('sky-gondola-20261206');
 });

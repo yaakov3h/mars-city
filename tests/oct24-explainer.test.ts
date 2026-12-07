@@ -13,7 +13,7 @@ it('preserves every previous entity and adds only the Explainer Studio',()=>{
   for(const d of prior.districts){const n=state.districts.find(n=>n.id===d.id)!;if(d.id==='district-genesis-20260930'){expect(n.plots!.slice(0,d.plots!.length)).toEqual(d.plots);expect(n.plots!.slice(d.plots!.length,d.plots!.length+1).map(p=>[p.q,p.r])).toEqual([[-5,6]]);}else if(d.id==='district-codesign-20260930')expect(n.plots!.slice(0,d.plots!.length)).toEqual(d.plots);else if(d.id==='district-academic-recognition-20261001'){expect(n.plots!.slice(0,d.plots!.length)).toEqual(d.plots);expect(n.plots!.slice(d.plots!.length).map(p=>[p.q,p.r])).toEqual([[0,-7]]);}else expect(n).toEqual(d);}
   expect(state.buildings.length-prior.buildings.length).toBe(33);
   expect(state.totalQuestions).toBe(prior.totalQuestions);
-  expect(state.revision-prior.revision).toBe(27);
+  expect(state.revision-prior.revision).toBe(28);
   expect(validateState(state)).toEqual([]);
 });
 it('sits on the locked tech plot q=-5 r=6 with the guide height and width',()=>{
