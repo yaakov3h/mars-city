@@ -14,6 +14,6 @@ it('preserves every previous entity and adds only the Backup Vault and the Cat H
   expect(state.buildings.length-prior.buildings.length).toBe(32);
   expect(state.buildings.slice(-31,-28).map(b=>b.id)).toEqual([ID,'b-cat-house-20261026','b-dream-archive-20261027']);
   expect(state.totalQuestions).toBe(prior.totalQuestions);
-  expect(state.revision-prior.revision).toBe(25);
+  expect(state.revision-prior.revision).toBe(26);
   expect(validateState(state)).toEqual([]);
 });

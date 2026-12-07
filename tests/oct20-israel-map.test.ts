@@ -13,7 +13,7 @@ it('preserves all previous entities and adds the installation with no new questi
   for(const k of ['landmarks','creatures']as const)k==='landmarks'?expect(state.landmarks.slice(0,prior.landmarks.length)).toEqual(prior.landmarks):expect(state[k]).toEqual(prior[k]);expect(state.mosaic?.hexes).toEqual(prior.mosaic?.hexes);expect(state.mosaic?.segmentCapacity).toBe(prior.mosaic?.segmentCapacity);expect(state.mosaic?.tiles).toBeGreaterThanOrEqual(prior.mosaic?.tiles??0);
   expect(state.buildings.length-prior.buildings.length).toBe(33);
   expect(state.totalQuestions-prior.totalQuestions).toBe(0);
-  expect(state.revision-prior.revision).toBe(28);
+  expect(state.revision-prior.revision).toBe(29);
   expect(validateState(state)).toEqual([]);
 });
 it('reserves five free plots beyond all craters and rocks, hugging the city edge',()=>{

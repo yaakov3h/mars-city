@@ -15,7 +15,7 @@ it('preserves every previous entity and adds only the joint monument landmark',(
   expect(state.landmarks.slice(prior.landmarks.length).map(l=>l.id)).toEqual([JOINT_MONUMENT_ID,'l-birthday-monolith-20261106']);
   expect(state.buildings.length).toBe(prior.buildings.length+32);
   expect(state.totalQuestions).toBe(prior.totalQuestions);
-  expect(state.revision-prior.revision).toBe(26);
+  expect(state.revision-prior.revision).toBe(27);
   expect(validateState(state)).toEqual([]);
 });
 it('stands on the free, rock-clear plot q=-4 r=6, mirroring the Genesis Core data shape',()=>{
