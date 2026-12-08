@@ -51,6 +51,6 @@ it('ledger entry is one upgrade of the Story Stars world, above ground, abstract
  expect(ev.summary.he).toContain('מגדל המדף');expect(ev.summary.he).toContain('מעל הקרקע');
  expect(ev.summary.en).toContain('above ground');expect(ev.summary.en).toContain('upgrade');
  expect(events.events.filter(e=>e.id==='shelf-tower-20261126')).toHaveLength(1);
- expect(state.revision).toBe(74);
- expect(state.buildings.at(-8)!.id).toBe(SHELF_TOWER_ID);expect(events.events.at(-8)!.id).toBe('shelf-tower-20261126');
+ expect(state.revision).toBe(75);
+ expect(state.buildings.at(-9)!.id).toBe(SHELF_TOWER_ID);expect(events.events.at(-9)!.id).toBe('shelf-tower-20261126');
 });
