@@ -98,3 +98,6 @@ button{touch-action:manipulation}
 .rug-look-hint{color:#f3d7a7;font-size:12px;padding-inline-start:6px}
 #world-wrap.rug-floor-active #world{touch-action:none;cursor:grab}
 #world-wrap.rug-floor-active #world:active{cursor:grabbing}
+.time-cat-locate{border-color:#eab67b!important;background:#23314b!important;color:#f2c57e!important}
+.time-cat-key{pointer-events:auto;cursor:pointer;touch-action:manipulation}
+.time-cat-live{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
