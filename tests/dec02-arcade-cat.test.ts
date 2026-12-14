@@ -50,6 +50,6 @@ it('ledger entry is one Arcade Cat building, above ground, abstract',()=>{
  expect(ev.summary.he).toContain('ארון המשחקים של החתול');expect(ev.summary.he).toContain('מעל הקרקע');
  expect(ev.summary.en).toContain('above ground');expect(ev.summary.en).toContain('Arcade Cat Cabinet');
  expect(events.events.filter(e=>e.id==='arcade-cat-20261202')).toHaveLength(1);
- expect(state.revision).toBe(76);
- expect(state.buildings.at(-7)!.id).toBe(ARCADE_CAT_ID);expect(events.events.at(-7)!.id).toBe('arcade-cat-20261202');
+ expect(state.revision).toBe(77);
+ expect(state.buildings.at(-8)!.id).toBe(ARCADE_CAT_ID);expect(events.events.at(-8)!.id).toBe('arcade-cat-20261202');
 });
