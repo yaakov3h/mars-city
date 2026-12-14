@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "mode": "live",
-  "revision": 78,
+  "revision": 79,
   "foundedAt": "2026-09-30T01:22:49+03:00",
-  "lastUpdated": "2026-12-14T12:23:49+02:00",
+  "lastUpdated": "2026-12-14T20:24:51+02:00",
   "totalQuestions": 40,
   "districts": [
     {
@@ -628,6 +628,22 @@
           "q": 7,
           "r": -1,
           "foundedAt": "2026-12-14T12:23:49+02:00"
+        }
+      ]
+    },
+    {
+      "id": "district-open-workshop-20261214",
+      "category": "CREATIVE",
+      "q": 7,
+      "r": 2,
+      "demand": 1,
+      "questionCount": 0,
+      "foundedAt": "2026-12-14T20:24:51+02:00",
+      "plots": [
+        {
+          "q": 7,
+          "r": 2,
+          "foundedAt": "2026-12-14T20:24:51+02:00"
         }
       ]
     }
@@ -2254,6 +2270,28 @@
       "questionCount": 0,
       "createdAt": "2026-12-14T12:23:49+02:00",
       "lastUpdated": "2026-12-14T12:23:49+02:00"
+    },
+    {
+      "id": "b-open-workshop-20261214",
+      "districtId": "district-open-workshop-20261214",
+      "name": {
+        "he": "סדנת המשחקים הפתוחה",
+        "en": "The Open Game Workshop"
+      },
+      "subcategory": "GAME_WORKSHOP",
+      "q": 0,
+      "r": 0,
+      "plot": {
+        "q": 7,
+        "r": 2
+      },
+      "height": 10,
+      "width": 14,
+      "complexity": 3,
+      "activity": 1,
+      "questionCount": 0,
+      "createdAt": "2026-12-14T20:24:51+02:00",
+      "lastUpdated": "2026-12-14T20:24:51+02:00"
     }
   ],
   "creatures": [],
