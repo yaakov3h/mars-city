@@ -83,6 +83,17 @@ box(-2.45,3.34,front+.151,2.1,.42,.075,brown);
 box(-2.45,3.19,front+.199,1.94,.026,.011,cyan);
 const canvas=document.createElement('canvas');canvas.width=512;canvas.height=104;const ctx=canvas.getContext('2d');ctx.direction='rtl';ctx.textAlign='center';ctx.textBaseline='middle';ctx.fillStyle='#f8dcac';ctx.font='bold 61px Arial';ctx.fillText('בית הסף',256,54);const tex=new T.CanvasTexture(canvas);tex.colorSpace=T.SRGBColorSpace;
 mesh(new T.PlaneGeometry(2.02,.409),new T.MeshBasicMaterial({map:tex,transparent:true,depthWrite:false}),-2.45,3.34,front+.196);
-const target=box(.56,1.92,front+.28,1.98,2.65,.13,new T.MeshBasicMaterial({visible:false}));target.userData={...parcel.userData,experience:HEARTH_ID,noMerge:true};world.hit.push(target);
+// The turquoise/brass entrance key occupies the original porthole on the door leaf.
+const key=group(.92,1.64,.15,0,door);key.visible=false;
+const rim=m(0xd18b54,.63,.41),mint=m(0x47d8c1,.63,.32),navy=m(0x1f3147,.63,.15);
+for(const [z,rt,rb,h,mat] of [[.015,.62,.49,.11,navy],[.115,.54,.62,.09,rim],[.185,.46,.51,.09,mint]])cyl(0,0,z,rt,rb,h,mat,12,key).rotation.x=Math.PI/2;
+const keyArt=document.createElement('canvas');keyArt.width=keyArt.height=128;
+const g=keyArt.getContext('2d');g.fillStyle='#133744';g.fillRect(0,0,128,128);g.strokeStyle='#f9d99c';g.lineWidth=4;g.beginPath();g.arc(64,64,57,0,Math.PI*2);g.stroke();
+g.strokeStyle='#a1ffe1';g.lineWidth=6;g.lineCap='round';g.lineJoin='round';g.beginPath();g.moveTo(72,36);g.lineTo(96,36);g.lineTo(96,92);g.lineTo(72,92);g.moveTo(35,64);g.lineTo(77,64);g.moveTo(63,51);g.lineTo(77,64);g.lineTo(63,77);g.stroke();
+const keyTex=new T.CanvasTexture(keyArt);keyTex.colorSpace=T.SRGBColorSpace;
+mesh(new T.CircleGeometry(.442,36),new T.MeshBasicMaterial({map:keyTex}),0,0,.234,key);
+key.traverse(o=>{o.userData.noMerge=true;});
+const target=cyl(0,0,.14,.69,.69,.24,new T.MeshBasicMaterial({visible:false}),24,key);target.rotation.x=Math.PI/2;
+target.userData={...parcel.userData,experience:HEARTH_ID,noMerge:true,doorKey:key};world.hit.push(target);
 return {root,door,target};
                                          }
