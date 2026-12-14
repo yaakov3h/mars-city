@@ -1,4 +1,5 @@
 import {Vector3} from 'three';
+import {RUG_ID,RUG_DECK} from './rug-pavilion';
 import {HEARTH_ID} from './hearth/exterior.js';
 import {addWallSigns} from './wall-signs';
 import {addCulture,gallery} from './culture';
@@ -51,7 +52,7 @@ for(const ev of ['contextmenu','selectstart'])document.addEventListener(ev,e=>{c
 const experienceDialog=document.createElement('dialog');experienceDialog.className='experience-dialog';document.body.append(experienceDialog);
 let clearHearth:(()=>void)|undefined;
 function closeExperience(){clearHearth?.();clearHearth=undefined;experienceDialog.classList.remove('city-hearth');experienceDialog.removeAttribute('aria-labelledby');experienceDialog.replaceChildren();experienceDialog.querySelector('iframe')?.remove();experienceDialog.close();experienceOpen=false;world.setPaused(!(tab==='city'||tab==='history'))}
-function openExperience(kind:string){if(kind===HEARTH_ID){void openHearth();return;}if(kind!=='gallery')return;experienceOpen=true;world.setPaused(true);experienceDialog.innerHTML='<button class="experience-close" aria-label="Close">✕ סגירה</button>'+`<h2>גלריית מאדים</h2><p>תמונות מדעיות · אין חסות או שותפות של NASA</p><p>שלט מזג האוויר: מדידות Curiosity במכתש גייל, לשימוש הסברתי בלבד. התאריך על השלט הוא תאריך המדידה, לא היום. המקור: CAB / REMS. הנתונים מתפרסמים באיחור ואינם תחזית.<br><a href="https://mars.nasa.gov/rss/api/?feed=weather&amp;category=msl&amp;feedtype=json" target="_blank" rel="noopener noreferrer">מקור נתוני מזג האוויר</a></p><div class="mars-gallery">${gallery.map(item=>`<figure><img src="${import.meta.env.BASE_URL}gallery/${item.file}" alt="${item.title}"><figcaption><strong>${item.title}</strong><br>${item.credit}<br><a href="${item.url}" target="_blank" rel="noopener noreferrer">מקור ותיאור התמונה</a></figcaption></figure>`).join('')}</div>`;experienceDialog.querySelector('.experience-close')!.addEventListener('click',closeExperience);experienceDialog.showModal()}
+function openExperience(kind:string){if(kind===RUG_ID){void rugFloor(true);return;}if(kind===HEARTH_ID){void openHearth();return;}if(kind!=='gallery')return;experienceOpen=true;world.setPaused(true);experienceDialog.innerHTML='<button class="experience-close" aria-label="Close">✕ סגירה</button>'+`<h2>גלריית מאדים</h2><p>תמונות מדעיות · אין חסות או שותפות של NASA</p><p>שלט מזג האוויר: מדידות Curiosity במכתש גייל, לשימוש הסברתי בלבד. התאריך על השלט הוא תאריך המדידה, לא היום. המקור: CAB / REMS. הנתונים מתפרסמים באיחור ואינם תחזית.<br><a href="https://mars.nasa.gov/rss/api/?feed=weather&amp;category=msl&amp;feedtype=json" target="_blank" rel="noopener noreferrer">מקור נתוני מזג האוויר</a></p><div class="mars-gallery">${gallery.map(item=>`<figure><img src="${import.meta.env.BASE_URL}gallery/${item.file}" alt="${item.title}"><figcaption><strong>${item.title}</strong><br>${item.credit}<br><a href="${item.url}" target="_blank" rel="noopener noreferrer">מקור ותיאור התמונה</a></figcaption></figure>`).join('')}</div>`;experienceDialog.querySelector('.experience-close')!.addEventListener('click',closeExperience);experienceDialog.showModal()}
 experienceDialog.addEventListener('cancel',e=>{e.preventDefault();closeExperience()});world.onExperience=openExperience;
 let hearthBusy=false;
 async function openHearth(){if(experienceOpen||hearthBusy)return;hearthBusy=true;experienceOpen=true;world.setPaused(true);try{const {mountHearth}=await import('./hearth/experience');experienceDialog.replaceChildren();experienceDialog.showModal();clearHearth=mountHearth(experienceDialog,closeExperience,settings.lang);}catch{closeExperience();}finally{hearthBusy=false;}}
@@ -59,6 +60,37 @@ const hearthNav=document.createElement('div');hearthNav.className='hearth-map-li
 function syncHearth(){const present=activeState().buildings.some(b=>b.id===HEARTH_ID);hearthNav.hidden=!present;hearthNav.style.display=present?'':'none';}
 hearthEnter.hidden=true;hearthLocate.onclick=()=>{cinematic=false;world.frameHearth();};hearthEnter.onclick=()=>openExperience(HEARTH_ID);hearthReady=true;syncHearth();
 setInterval(()=>{if(!hearthReady)return;const g=world.root.children.find(o=>o.userData.buildingId===HEARTH_ID);const door=world.hit.find(o=>o.userData.experience===HEARTH_ID);let show=false;if(g&&door&&hearthNav.offsetParent!==null){const m=door.matrixWorld.elements;const v=new Vector3(m[12],m[13],m[14]).project(world.camera);if(v.z<1&&Math.abs(v.x)<.92&&Math.abs(v.y)<.9&&world.camera.position.distanceTo(g.position)<60){const r=(document.getElementById('world') as HTMLCanvasElement).getBoundingClientRect();hearthEnter.style.left=r.left+(v.x+1)*r.width/2+'px';hearthEnter.style.top=r.top+(1-v.y)*r.height/2+'px';show=true;}}hearthEnter.hidden=!show;},200);
+// The aperture is part of the city scene; its upper floor and lower room are both above grade.
+const rugWrap=document.getElementById('world-wrap')!;
+const rugLocate=document.createElement('button');rugLocate.type='button';rugLocate.className='rug-locate';rugLocate.innerHTML='<svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m12 3 9 9-9 9-9-9z" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="3.4" fill="currentColor"/></svg>';rugWrap.append(rugLocate);
+const rugCue=document.createElement('button');rugCue.type='button';rugCue.className='rug-cue';rugCue.innerHTML='<svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 6h14M12 8v12m-5-5 5 5 5-5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>';rugWrap.append(rugCue);
+const rugPanel=document.createElement('div');rugPanel.className='rug-panel';rugPanel.hidden=true;rugPanel.setAttribute('role','group');const rugReturn=document.createElement('button');rugReturn.type='button';rugPanel.append(rugReturn);rugWrap.append(rugPanel);
+const rugGroup=()=>world.root.children.find(o=>o.userData.buildingId===RUG_ID);
+let rugInside=false,rugMoving=false,rugStart:{p:Vector3,t:Vector3}|undefined;
+let rugMoveCleanup:(()=>void)|undefined;
+const rugAim=new Vector3();
+function rugPose(p:Vector3,t:Vector3){world.camera.position.copy(p);world.controls.target.copy(t);world.camera.lookAt(t);world.camera.updateMatrixWorld();}
+function rugSync(){const g=rugGroup(),r=(document.getElementById('world') as HTMLCanvasElement).getBoundingClientRect(),he=settings.lang==='he';const city=tab==='city'||tab==='history';
+ const locked=!!rugWrap.querySelector('.review-panel:not([hidden])')&&rugWrap.classList.contains('review-active')||rugWrap.classList.contains('ug-active')||rugWrap.classList.contains('mosaic-active');
+ if((!city||!g||locked)&&(rugInside||rugMoving)){rugMoveCleanup?.();if(rugStart)rugPose(rugStart.p,rugStart.t);rugStart=undefined;rugMoving=false;rugInside=false;world.controls.enabled=true;}
+ rugWrap.classList.toggle('rug-floor-active',rugInside||rugMoving);rugLocate.hidden=!g||!city||locked||rugInside||rugMoving;rugLocate.title=he?'אל החור בשטיח':'Find the Hole in the Rug';rugLocate.setAttribute('aria-label',rugLocate.title);rugLocate.style.top=hearthNav.hidden?'46px':'86px';
+ rugPanel.hidden=!rugInside||rugMoving;rugPanel.setAttribute('aria-label',he?'החור בשטיח':'The Hole in the Rug');rugReturn.textContent=he?'חזרה לשטיח':'Back to the rug';rugCue.title=he?'מעבר דרך השטיח':'Go through the rug';rugCue.setAttribute('aria-label',rugCue.title);
+ rugCue.hidden=true;if(!g||!city||locked||rugInside||rugMoving||experienceOpen||!r.width)return;
+ const wp=g.position;const v=rugAim.set(wp.x,wp.y+RUG_DECK+.15,wp.z).project(world.camera);if(v.z>=1||v.z<=-1||Math.abs(v.x)>.86||Math.abs(v.y)>.81||world.camera.position.distanceTo(wp)>48)return;
+ if(world.camera.position.y<wp.y+RUG_DECK+2)return;
+ rugCue.style.left=r.left+(v.x+1)*r.width/2+'px';rugCue.style.top=r.top+(1-v.y)*r.height/2+'px';rugCue.hidden=false;
+}
+function rugFloor(enter:boolean){const g=rugGroup();if(!g||rugMoving||rugInside===enter||experienceOpen)return;cinematic=false;rugMoving=true;world.controls.enabled=false;const wp=g.position;
+ const from={p:world.camera.position.clone(),t:world.controls.target.clone()};if(enter)rugStart=from;if(!rugStart){rugMoving=false;world.controls.enabled=true;return;}
+ const high={p:wp.clone().add(new Vector3(-.14,8.3,-.21)),t:wp.clone().add(new Vector3(.02,4.8,.55))};
+ const narrow=world.camera.aspect<.82;const low={p:wp.clone().add(new Vector3(narrow?-.85:-2.30,2.45,-3.84)),t:wp.clone().add(new Vector3(narrow?-.55:.65,2.36,2.90))};
+ const below={p:wp.clone().add(new Vector3(0,2.65,-.25)),t:wp.clone().add(new Vector3(0,2.3,2.6))};const poses=enter?[from,high,below,low]:[from,below,high,rugStart];const start=performance.now(),duration=settings.reduced?0:1550;let id=0;
+ const done=()=>{rugMoveCleanup=undefined;rugInside=enter;rugMoving=false;if(!enter){world.controls.enabled=true;rugStart=undefined;}rugSync();(enter?rugReturn:rugCue).focus({preventScroll:true});};
+ const tick=()=>{const f=duration?Math.max(0,Math.min(1,(performance.now()-start)/duration)):1;const u=f*3,i=Math.min(2,Math.floor(u)),x=u-i,a=x*x*(3-2*x);rugPose(poses[i].p.clone().lerp(poses[i+1].p,a),poses[i].t.clone().lerp(poses[i+1].t,a));if(f<1)id=requestAnimationFrame(tick);else done();};
+ rugMoveCleanup=()=>{cancelAnimationFrame(id);rugMoveCleanup=undefined;};rugSync();id=requestAnimationFrame(tick);
+}
+rugLocate.onclick=()=>{cinematic=false;world.frameRug();rugSync();};rugCue.onclick=()=>rugFloor(true);rugReturn.onclick=()=>rugFloor(false);
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&rugInside&&!experienceOpen){e.preventDefault();rugFloor(false);}});setInterval(rugSync,110);rugSync();
 const cultureMenu=document.createElement('div');cultureMenu.className='culture-menu';cultureMenu.innerHTML='<button data-culture="gallery" aria-label="גלריית מאדים" title="גלריית מאדים"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="2.5" y="3.5" width="19" height="17" rx="4" stroke="currentColor" stroke-width="1.5"/><circle cx="16.5" cy="8.5" r="2" fill="#e9b180"/><path d="m4 18 5-6 4 4 3-3 4 5" stroke="#9ed5c8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>';document.querySelector('.hero-actions')!.append(cultureMenu);
 cultureMenu.addEventListener('click',e=>{const b=(e.target as HTMLElement).closest<HTMLButtonElement>('[data-culture]');if(b)openExperience(b.dataset.culture!)});
 

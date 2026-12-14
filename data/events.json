@@ -1046,6 +1046,19 @@
         "he": "בית הסף: בית נחושת מעל הקרקע, עם חממת גג, מרפסת, חתולים וסיור אינטראקטיבי דרך דלת המחוברת לשביל העיר.",
         "en": "The Threshold House: an above-ground copper habitat with a rooftop greenhouse, a balcony, cats, and an interactive interior entered from the city path."
       }
+    },
+    {
+      "id": "rug-hole-20261214",
+      "kind": "concept_milestone",
+      "category": "PERSONAL_PROJECTS",
+      "subcategory": "INTERACTIVE_PLAY",
+      "complexity": 3,
+      "importance": 2,
+      "occurredAt": "2026-12-14T11:14:49+02:00",
+      "summary": {
+        "he": "החור בשטיח: ביתן משחקים מעל קרקע מאדים, עם שטיח מוגבה, חתול מכושף ומעבר דרך רצפת השטיח.",
+        "en": "The Hole in the Rug: an above-ground game pavilion with a raised rug, a wizard cat, and a passage through the rug floor."
+      }
     }
   ]
 }

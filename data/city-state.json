@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "mode": "live",
-  "revision": 76,
+  "revision": 77,
   "foundedAt": "2026-09-30T01:22:49+03:00",
-  "lastUpdated": "2026-12-14T05:19:00+02:00",
+  "lastUpdated": "2026-12-14T11:14:49+02:00",
   "totalQuestions": 40,
   "districts": [
     {
@@ -596,6 +596,22 @@
           "q": 7,
           "r": 0,
           "foundedAt": "2026-12-14T05:19:00+02:00"
+        }
+      ]
+    },
+    {
+      "id": "district-rug-hole-20261214",
+      "category": "PERSONAL_PROJECTS",
+      "q": 7,
+      "r": 1,
+      "demand": 1,
+      "questionCount": 0,
+      "foundedAt": "2026-12-14T11:14:49+02:00",
+      "plots": [
+        {
+          "q": 7,
+          "r": 1,
+          "foundedAt": "2026-12-14T11:14:49+02:00"
         }
       ]
     }
@@ -2178,6 +2194,28 @@
       "questionCount": 0,
       "createdAt": "2026-12-14T05:19:00+02:00",
       "lastUpdated": "2026-12-14T05:19:00+02:00"
+    },
+    {
+      "id": "b-rug-hole-20261214",
+      "districtId": "district-rug-hole-20261214",
+      "name": {
+        "he": "החור בשטיח",
+        "en": "The Hole in the Rug"
+      },
+      "subcategory": "INTERACTIVE_PLAY",
+      "q": 0,
+      "r": 0,
+      "plot": {
+        "q": 7,
+        "r": 1
+      },
+      "height": 9,
+      "width": 10,
+      "complexity": 3,
+      "activity": 1,
+      "questionCount": 0,
+      "createdAt": "2026-12-14T11:14:49+02:00",
+      "lastUpdated": "2026-12-14T11:14:49+02:00"
     }
   ],
   "creatures": [],
