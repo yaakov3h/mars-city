@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "mode": "live",
-  "revision": 75,
+  "revision": 76,
   "foundedAt": "2026-09-30T01:22:49+03:00",
-  "lastUpdated": "2026-12-08T06:45:00+02:00",
+  "lastUpdated": "2026-12-14T05:19:00+02:00",
   "totalQuestions": 40,
   "districts": [
     {
@@ -580,6 +580,22 @@
           "q": -1,
           "r": -2,
           "foundedAt": "2026-12-08T06:45:00+02:00"
+        }
+      ]
+    },
+    {
+      "id": "district-hearth-20261214",
+      "category": "PERSONAL_PROJECTS",
+      "q": 7,
+      "r": 0,
+      "demand": 1,
+      "questionCount": 0,
+      "foundedAt": "2026-12-14T05:19:00+02:00",
+      "plots": [
+        {
+          "q": 7,
+          "r": 0,
+          "foundedAt": "2026-12-14T05:19:00+02:00"
         }
       ]
     }
@@ -2140,6 +2156,28 @@
       "questionCount": 0,
       "createdAt": "2026-12-08T06:45:00+02:00",
       "lastUpdated": "2026-12-08T06:45:00+02:00"
+    },
+    {
+      "id": "b-hearth-20261214",
+      "districtId": "district-hearth-20261214",
+      "name": {
+        "he": "בית הסף",
+        "en": "The Threshold House"
+      },
+      "subcategory": "INTERACTIVE_HABITAT",
+      "q": 0,
+      "r": 0,
+      "plot": {
+        "q": 7,
+        "r": 0
+      },
+      "height": 11,
+      "width": 9,
+      "complexity": 3,
+      "activity": 1,
+      "questionCount": 0,
+      "createdAt": "2026-12-14T05:19:00+02:00",
+      "lastUpdated": "2026-12-14T05:19:00+02:00"
     }
   ],
   "creatures": [],

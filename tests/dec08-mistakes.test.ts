@@ -50,6 +50,6 @@ it('ledger entry is one Mistakes Building building, above ground, abstract',()=>
  expect(ev.summary.he).toContain('בניין הטעויות');expect(ev.summary.he).toContain('מעל הקרקע');
  expect(ev.summary.en).toContain('above ground');expect(ev.summary.en).toContain('Mistakes Building');
  expect(events.events.filter(e=>e.id==='mistakes-20261208')).toHaveLength(1);
- expect(state.revision).toBe(75);
- expect(state.buildings.at(-1)!.id).toBe(MISTAKES_ID);expect(events.events.at(-1)!.id).toBe('mistakes-20261208');
+ expect(state.revision).toBe(76);
+ expect(state.buildings.at(-2)!.id).toBe(MISTAKES_ID);expect(events.events.at(-2)!.id).toBe('mistakes-20261208');
 });

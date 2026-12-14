@@ -1033,6 +1033,19 @@
         "he": "בניין הטעויות: מגדל עקום בכוונה בחמש קומות צבעוניות ליד שכונת הלימודים. קומת פוסט-איט עם הדבק שנכשל, קומת פניצילין עם העובש שנשכח, קומת שבבי שוקולד עם העוגייה שלא יצאה כמתוכנן, וקומה ורודה בלי שום קשר לשום דבר, עם ברווז ענק. הקומה העליונה נשארה ריקה עם השלט ״כאן היה אמור להיות משהו״, ומעליה פיגומים עם שלט ״מקום שמור לטעויות עתידיות״ ודגל פתק. חתולים גדולים משגיחים מהרחבה ומהפיגומים. הכל מעל הקרקע, באור היום התמידי של העיר",
         "en": "The Mistakes Building: a deliberately crooked five-storey tower in bright colours beside the learning quarter. A sticky-note storey for the glue that failed, a penicillin storey for the forgotten mould, a chocolate-chip storey for the cookie that did not go as planned, and a pink storey with no connection to anything, home to a giant duck. The top storey stays empty with a sign reading something was supposed to be here, and scaffolding above it carries a sign reserving the spot for future mistakes, with a sticky-note flag. Big cats keep watch from the pad and the scaffold. Everything above ground, in the city's permanent daylight."
       }
+    },
+    {
+      "id": "hearth-20261214",
+      "kind": "concept_milestone",
+      "category": "PERSONAL_PROJECTS",
+      "subcategory": "INTERACTIVE_HABITAT",
+      "complexity": 3,
+      "importance": 2,
+      "occurredAt": "2026-12-14T05:19:00+02:00",
+      "summary": {
+        "he": "בית הסף: בית נחושת מעל הקרקע, עם חממת גג, מרפסת, חתולים וסיור אינטראקטיבי דרך דלת המחוברת לשביל העיר.",
+        "en": "The Threshold House: an above-ground copper habitat with a rooftop greenhouse, a balcony, cats, and an interactive interior entered from the city path."
+      }
     }
   ]
 }
