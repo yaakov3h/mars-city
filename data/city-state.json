@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "mode": "live",
-  "revision": 79,
+  "revision": 80,
   "foundedAt": "2026-09-30T01:22:49+03:00",
-  "lastUpdated": "2026-12-14T20:24:51+02:00",
+  "lastUpdated": "2026-12-14T22:23:12+02:00",
   "totalQuestions": 40,
   "districts": [
     {
@@ -644,6 +644,22 @@
           "q": 7,
           "r": 2,
           "foundedAt": "2026-12-14T20:24:51+02:00"
+        }
+      ]
+    },
+    {
+      "id": "district-time-cat-station-20261214",
+      "category": "CREATIVE",
+      "q": 5,
+      "r": 2,
+      "demand": 1,
+      "questionCount": 0,
+      "foundedAt": "2026-12-14T22:23:12+02:00",
+      "plots": [
+        {
+          "q": 5,
+          "r": 2,
+          "foundedAt": "2026-12-14T22:23:12+02:00"
         }
       ]
     }
@@ -2292,6 +2308,28 @@
       "questionCount": 0,
       "createdAt": "2026-12-14T20:24:51+02:00",
       "lastUpdated": "2026-12-14T20:24:51+02:00"
+    },
+    {
+      "id": "b-time-cat-station-20261214",
+      "districtId": "district-time-cat-station-20261214",
+      "name": {
+        "he": "תחנת הזמן של החתול",
+        "en": "The Time Cat Station"
+      },
+      "subcategory": "TIME_CAT_EDITIONS",
+      "q": 0,
+      "r": 0,
+      "plot": {
+        "q": 5,
+        "r": 2
+      },
+      "height": 14,
+      "width": 14,
+      "complexity": 3,
+      "activity": 1,
+      "questionCount": 0,
+      "createdAt": "2026-12-14T22:23:12+02:00",
+      "lastUpdated": "2026-12-14T22:23:12+02:00"
     }
   ],
   "creatures": [],
