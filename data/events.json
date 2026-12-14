@@ -1072,6 +1072,19 @@
         "he": "קליטה מקומית: תחנת האזנה מעל הקרקע עם צלחת מתכווננת ומפת אותות להמחשה.",
         "en": "Local Signal: an above-ground listening station with a steerable dish and an illustrative signal map."
       }
+    },
+    {
+      "id": "open-workshop-20261214",
+      "kind": "concept_milestone",
+      "category": "CREATIVE",
+      "subcategory": "GAME_WORKSHOP",
+      "complexity": 3,
+      "importance": 2,
+      "occurredAt": "2026-12-14T20:24:51+02:00",
+      "summary": {
+        "he": "סדנת המשחקים הפתוחה: שולחן אב־טיפוס מעל הקרקע עם קלפי שנים, לוח ניקוד וחיבור לשביל העיר.",
+        "en": "The Open Game Workshop: an above-ground prototype workbench with year cards, a score board, and a connection to the city path."
+      }
     }
   ]
 }
