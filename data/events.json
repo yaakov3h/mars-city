@@ -1085,6 +1085,19 @@
         "he": "סדנת המשחקים הפתוחה: שולחן אב־טיפוס מעל הקרקע עם קלפי שנים, לוח ניקוד וחיבור לשביל העיר.",
         "en": "The Open Game Workshop: an above-ground prototype workbench with year cards, a score board, and a connection to the city path."
       }
+    },
+    {
+      "id": "time-cat-station-20261214",
+      "kind": "concept_milestone",
+      "category": "CREATIVE",
+      "subcategory": "TIME_CAT_EDITIONS",
+      "complexity": 3,
+      "importance": 2,
+      "occurredAt": "2026-12-14T22:23:12+02:00",
+      "summary": {
+        "he": "תחנת הזמן של החתול: שלושה שעונים וחוגה שמחליפה את תצוגת המהדורה בחלון.",
+        "en": "The Time Cat Station: three clocks and a dial that changes the edition displayed in the window."
+      }
     }
   ]
 }
