@@ -16,6 +16,14 @@ export function buildRugPavilion(root:T.Group,world:World){
  box(9.7,3.55,.19,ink,0,2.55,4.48);box(.18,3.55,9,teal,4.72,2.55,0);box(.14,2.7,5.7,ink,-4.7,2.16,1.55);
  for(const x of [-3,3]){const m=box(1.35,.25,1.35,clay,x,.92,2.66);m.rotation.y=Math.PI/4;}
  // The lower gallery is a finished room, not an unlit gap beneath the platform.
+ const noteFace=document.createElement('canvas');noteFace.width=720;noteFace.height=240;
+ const n=noteFace.getContext('2d')!;n.fillStyle='#ffdfaa';n.fillRect(0,0,720,240);n.strokeStyle='#805235';n.lineWidth=8;n.strokeRect(12,12,696,216);n.strokeStyle='#b7794d';n.lineWidth=2;n.strokeRect(26,26,668,188);
+ n.fillStyle='#5c3045';for(const x of [48,672])for(const y of [49,191]){n.beginPath();n.arc(x,y,7,0,Math.PI*2);n.fill();}
+ n.textAlign='center';n.textBaseline='middle';n.direction='rtl';n.font='bold 61px Arial';n.fillText('נא לא להאכיל את החור',360,88,580);n.fillText('ברהיטים. שוב.',360,159,580);
+ const nt=new T.CanvasTexture(noteFace);nt.colorSpace=T.SRGBColorSpace;nt.anisotropy=4;
+ const nm=new T.MeshBasicMaterial({map:nt});nm.userData.preserveRealismSurface=true;
+ box(3.43,1.21,.15,brass,-.15,2.96,4.24);
+ const warning=mesh(new T.PlaneGeometry(3.32,1.11),nm,-.15,2.96,4.152);warning.rotation.y=Math.PI;warning.name='rug-furniture-note';
  const floorMat=surface('#408984'),floorPink=surface('#a95184'),wallPanel=surface('#59466e');
  for(let a=-3;a<=3;a++)for(let b=-3;b<=3;b++){box(.82,.035,.82,(a+b)%2===0?floorMat:teal,a*.86,RUG_FLOOR+.025,b*.86);}
  box(9.1,.09,.09,glow,0,4.10,4.26);box(.09,.09,8.4,glow,4.52,4.10,0);box(8.7,.08,.08,brass,0,3.98,4.28);
@@ -66,8 +74,17 @@ export function buildRugPavilion(root:T.Group,world:World){
  ball(.085,rose,0,2.03,-.668,cat);const tail=new T.CatmullRomCurve3([new T.Vector3(.45,.6,.21),new T.Vector3(.92,.7,.47),new T.Vector3(1.32,1.11,.65),new T.Vector3(1.53,1.54,.71),new T.Vector3(1.43,2,.56)]);mesh(new T.TubeGeometry(tail,18,.125,8,false),cream,0,0,0,cat);
  for(let i=0;i<5;i++){const v=tail.getPoint(.3+i*.14);const band=mesh(new T.TorusGeometry(.127,.045,6,12),clay,v.x,v.y,v.z,cat);band.quaternion.setFromUnitVectors(new T.Vector3(0,0,1),tail.getTangent(.3+i*.14));}
  const star=new T.Group();cat.add(star);star.position.set(0,3.54,-.11);const pts=Array.from({length:6},(_,i)=>{const a=i*Math.PI*4/5;return new T.Vector3(Math.sin(a)*.48,Math.cos(a)*.48,0)});mesh(new T.TubeGeometry(new T.CatmullRomCurve3(pts),30,.035,5,false),glow,0,0,0,star);
- // No visible overlay mesh, and do not merge the hit surface into nearby geometry.
- const hit=mesh(new T.CircleGeometry(1.77,40),new T.MeshBasicMaterial({transparent:true,opacity:0,depthWrite:false,side:T.DoubleSide}),0,RUG_DECK+.105,0);hit.rotation.x=-Math.PI/2;hit.userData={experience:RUG_ID,noMerge:true};world.hit.push(hit);
- root.userData.rugInterior=new T.Vector3(0,RUG_FLOOR+1.1,1.85);
+ // The entry control is bolted to the rim and leaves the opening clear.
+ const button=new T.Group();button.name='rug-rim-control';button.position.set(-1.52,RUG_DECK+.12,-1.52);root.add(button);
+ const darkMetal=surface('#316f72',.38),brightMetal=surface('#ffd291',.35),cap=surface('#3fe2cb',.23);
+ mesh(new T.CylinderGeometry(.57,.61,.15,20),darkMetal,0,.045,0,button);
+ mesh(new T.CylinderGeometry(.52,.56,.11,24),brass,0,.165,0,button);
+ mesh(new T.CylinderGeometry(.37,.44,.17,24),cap,0,.24,0,button);
+ const border=mesh(new T.TorusGeometry(.43,.035,6,24),brightMetal,0,.259,0,button);border.rotation.x=-Math.PI/2;
+ box(.21,.023,.06,ink,0,.335,-.13,button);box(.043,.023,.28,ink,0,.335,.01,button);
+ for(const x of [-1,1])box(.042,.023,.16,ink,x*.053,.335,.10,button).rotation.y=x*Math.PI/4;
+ for(const x of [-1,1])ball(.036,brightMetal,x*.48,.22,0,button);
+ const hit=mesh(new T.CylinderGeometry(.64,.64,.37,18),new T.MeshBasicMaterial({transparent:true,opacity:0,depthWrite:false}),0,.18,0,button);hit.userData={experience:RUG_ID,noMerge:true};world.hit.push(hit);
+ root.userData.rugControl=button;
  return {hit};
 }

@@ -4,6 +4,7 @@ import {SIGNAL_ID} from './signal-station';
 import {mountSignal} from './signal-console';
 import {Vector3} from 'three';
 import {RUG_ID,RUG_DECK} from './rug-pavilion';
+import {aimRug,rugAngles,turnRug} from './rug-look';
 import {HEARTH_ID} from './hearth/exterior.js';
 import {addWallSigns} from './wall-signs';
 import {addCulture,gallery} from './culture';
@@ -78,34 +79,47 @@ setInterval(()=>{
 // The aperture is part of the city scene; its upper floor and lower room are both above grade.
 const rugWrap=document.getElementById('world-wrap')!;
 const rugLocate=document.createElement('button');rugLocate.type='button';rugLocate.className='rug-locate';rugLocate.innerHTML='<svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m12 3 9 9-9 9-9-9z" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="3.4" fill="currentColor"/></svg>';rugWrap.append(rugLocate);
-const rugCue=document.createElement('button');rugCue.type='button';rugCue.className='rug-cue';rugCue.innerHTML='<svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 6h14M12 8v12m-5-5 5 5 5-5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>';rugWrap.append(rugCue);
-const rugPanel=document.createElement('div');rugPanel.className='rug-panel';rugPanel.hidden=true;rugPanel.setAttribute('role','group');const rugReturn=document.createElement('button');rugReturn.type='button';rugPanel.append(rugReturn);rugWrap.append(rugPanel);
+const rugCue=document.createElement('button');rugCue.type='button';rugCue.className='rug-cue';rugWrap.append(rugCue);
+const rugPanel=document.createElement('div');rugPanel.className='rug-panel';rugPanel.hidden=true;rugPanel.setAttribute('role','group');
+const rugHint=document.createElement('span');rugHint.className='rug-look-hint';rugPanel.append(rugHint);
+const rugReturn=document.createElement('button');rugReturn.type='button';rugPanel.append(rugReturn);rugWrap.append(rugPanel);
+const rugCanvas=document.getElementById('world') as HTMLCanvasElement;
 const rugGroup=()=>world.root.children.find(o=>o.userData.buildingId===RUG_ID);
 let rugInside=false,rugMoving=false,rugStart:{p:Vector3,t:Vector3}|undefined;
 let rugMoveCleanup:(()=>void)|undefined;
-const rugAim=new Vector3();
+const rugAim=new Vector3(),rugEye=new Vector3(),rugTarget=new Vector3();
+let rugLook=rugAngles(new Vector3(0,0,1)),rugPointer:{id:number;x:number;y:number}|undefined;
+function clearRugPointer(){if(rugPointer&&rugCanvas.hasPointerCapture(rugPointer.id))rugCanvas.releasePointerCapture(rugPointer.id);rugPointer=undefined;}
+function rugTurn(dx:number,dy:number){if(!rugInside||rugMoving)return;rugLook=turnRug(rugLook,dx,dy);rugPose(rugEye,aimRug(rugEye,rugLook,rugTarget));}
+rugCanvas.addEventListener('pointerdown',e=>{if(!rugInside||rugMoving||rugPointer||e.button!==0)return;e.preventDefault();rugCanvas.setPointerCapture(e.pointerId);rugPointer={id:e.pointerId,x:e.clientX,y:e.clientY};});
+rugCanvas.addEventListener('pointermove',e=>{if(rugPointer?.id!==e.pointerId)return;const {x,y}=rugPointer;rugPointer={id:e.pointerId,x:e.clientX,y:e.clientY};rugTurn((e.clientX-x)*.008,(e.clientY-y)*.008);});
+for(const ev of ['pointerup','pointercancel','lostpointercapture'] as const)rugCanvas.addEventListener(ev,e=>{if(rugPointer?.id===e.pointerId)clearRugPointer();});
 function rugPose(p:Vector3,t:Vector3){world.camera.position.copy(p);world.controls.target.copy(t);world.camera.lookAt(t);world.camera.updateMatrixWorld();}
 function rugSync(){const g=rugGroup(),r=(document.getElementById('world') as HTMLCanvasElement).getBoundingClientRect(),he=settings.lang==='he';const city=tab==='city'||tab==='history';
  const locked=!!rugWrap.querySelector('.review-panel:not([hidden])')&&rugWrap.classList.contains('review-active')||rugWrap.classList.contains('ug-active')||rugWrap.classList.contains('mosaic-active');
- if((!city||!g||locked)&&(rugInside||rugMoving)){rugMoveCleanup?.();if(rugStart)rugPose(rugStart.p,rugStart.t);rugStart=undefined;rugMoving=false;rugInside=false;world.controls.enabled=true;}
+ if((!city||!g||locked)&&(rugInside||rugMoving)){rugMoveCleanup?.();if(rugStart)rugPose(rugStart.p,rugStart.t);rugStart=undefined;rugMoving=false;rugInside=false;clearRugPointer();world.fixedLook=false;world.controls.enabled=true;}
  rugWrap.classList.toggle('rug-floor-active',rugInside||rugMoving);rugLocate.hidden=!g||!city||locked||rugInside||rugMoving;rugLocate.title=he?'אל החור בשטיח':'Find the Hole in the Rug';rugLocate.setAttribute('aria-label',rugLocate.title);rugLocate.style.top=hearthNav.hidden?'46px':'86px';
- rugPanel.hidden=!rugInside||rugMoving;rugPanel.setAttribute('aria-label',he?'החור בשטיח':'The Hole in the Rug');rugReturn.textContent=he?'חזרה לשטיח':'Back to the rug';rugCue.title=he?'מעבר דרך השטיח':'Go through the rug';rugCue.setAttribute('aria-label',rugCue.title);
+ rugPanel.hidden=!rugInside||rugMoving;rugHint.textContent=he?'גררו כדי להסתכל מסביב':'Drag to look around';rugPanel.setAttribute('aria-label',he?'החור בשטיח':'The Hole in the Rug');rugReturn.textContent=he?'חזרה לשטיח':'Back to the rug';rugCue.title=he?'מעבר דרך השטיח':'Go through the rug';rugCue.setAttribute('aria-label',rugCue.title);
  rugCue.hidden=true;if(!g||!city||locked||rugInside||rugMoving||experienceOpen||!r.width)return;
- const wp=g.position;const v=rugAim.set(wp.x,wp.y+RUG_DECK+.15,wp.z).project(world.camera);if(v.z>=1||v.z<=-1||Math.abs(v.x)>.86||Math.abs(v.y)>.81||world.camera.position.distanceTo(wp)>48)return;
+ const wp=g.position,button=g.userData.rugControl;if(!button)return;const v=button.getWorldPosition(rugAim).project(world.camera);if(v.z>=1||v.z<=-1||Math.abs(v.x)>.86||Math.abs(v.y)>.81||world.camera.position.distanceTo(wp)>48)return;
  if(world.camera.position.y<wp.y+RUG_DECK+2)return;
  rugCue.style.left=r.left+(v.x+1)*r.width/2+'px';rugCue.style.top=r.top+(1-v.y)*r.height/2+'px';rugCue.hidden=false;
 }
-function rugFloor(enter:boolean){const g=rugGroup();if(!g||rugMoving||rugInside===enter||experienceOpen)return;cinematic=false;rugMoving=true;world.controls.enabled=false;const wp=g.position;
- const from={p:world.camera.position.clone(),t:world.controls.target.clone()};if(enter)rugStart=from;if(!rugStart){rugMoving=false;world.controls.enabled=true;return;}
+function rugFloor(enter:boolean){const g=rugGroup();if(!g||rugMoving||rugInside===enter||experienceOpen)return;cinematic=false;rugMoving=true;clearRugPointer();world.fixedLook=true;world.controls.enabled=false;const wp=g.position;
+ const from={p:world.camera.position.clone(),t:world.controls.target.clone()};if(enter)rugStart=from;if(!rugStart){rugMoving=false;world.fixedLook=false;world.controls.enabled=true;return;}
  const high={p:wp.clone().add(new Vector3(-.14,8.3,-.21)),t:wp.clone().add(new Vector3(.02,4.8,.55))};
- const narrow=world.camera.aspect<.82;const low={p:wp.clone().add(new Vector3(narrow?-.85:-2.30,2.45,-3.84)),t:wp.clone().add(new Vector3(narrow?-.55:.65,2.36,2.90))};
+ const narrow=world.camera.aspect<.82;const low={p:wp.clone().add(new Vector3(narrow?-.35:-2.30,2.45,narrow?-4.02:-3.84)),t:wp.clone().add(new Vector3(narrow?-.19:.65,narrow?2.23:2.36,2.90))};
  const below={p:wp.clone().add(new Vector3(0,2.65,-.25)),t:wp.clone().add(new Vector3(0,2.3,2.6))};const poses=enter?[from,high,below,low]:[from,below,high,rugStart];const start=performance.now(),duration=settings.reduced?0:1550;let id=0;
- const done=()=>{rugMoveCleanup=undefined;rugInside=enter;rugMoving=false;if(!enter){world.controls.enabled=true;rugStart=undefined;}rugSync();(enter?rugReturn:rugCue).focus({preventScroll:true});};
+ const done=()=>{rugMoveCleanup=undefined;rugInside=enter;rugMoving=false;if(enter){rugEye.copy(low.p);rugLook=rugAngles(low.t.clone().sub(low.p));}else{world.fixedLook=false;world.controls.enabled=true;rugStart=undefined;}rugSync();(enter?rugReturn:rugCue).focus({preventScroll:true});};
  const tick=()=>{const f=duration?Math.max(0,Math.min(1,(performance.now()-start)/duration)):1;const u=f*3,i=Math.min(2,Math.floor(u)),x=u-i,a=x*x*(3-2*x);rugPose(poses[i].p.clone().lerp(poses[i+1].p,a),poses[i].t.clone().lerp(poses[i+1].t,a));if(f<1)id=requestAnimationFrame(tick);else done();};
  rugMoveCleanup=()=>{cancelAnimationFrame(id);rugMoveCleanup=undefined;};rugSync();id=requestAnimationFrame(tick);
 }
 rugLocate.onclick=()=>{cinematic=false;world.frameRug();rugSync();};rugCue.onclick=()=>rugFloor(true);rugReturn.onclick=()=>rugFloor(false);
-document.addEventListener('keydown',e=>{if(e.key==='Escape'&&rugInside&&!experienceOpen){e.preventDefault();rugFloor(false);}});setInterval(rugSync,110);rugSync();
+document.addEventListener('keydown',e=>{if(!rugInside||rugMoving||experienceOpen||e.altKey||e.metaKey||e.ctrlKey)return;
+ const key=e.key,d=.17;
+ if(key==='Escape'){e.preventDefault();rugFloor(false);}
+ else if(key==='ArrowLeft'||key==='ArrowRight'||key==='ArrowUp'||key==='ArrowDown'){e.preventDefault();rugTurn(key==='ArrowLeft'?d:key==='ArrowRight'?-d:0,key==='ArrowUp'?d:key==='ArrowDown'?-d:0);}
+});setInterval(rugSync,110);rugSync();
 const signalLocate=document.createElement('button');signalLocate.type='button';signalLocate.className='rug-locate signal-locate';signalLocate.innerHTML='<svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 11a12 12 0 0 1 16 0M7 14a7.5 7.5 0 0 1 10 0m-7 3a3 3 0 0 1 4 0" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="12" cy="20" r="1.25" fill="currentColor"/></svg>';rugWrap.append(signalLocate);
 const signalKey=document.createElement('button');signalKey.type='button';signalKey.className='signal-key-access';signalKey.hidden=true;rugWrap.append(signalKey);
 let signalSelected=1;function openSignal(){if(experienceOpen||rugInside||rugMoving)return;experienceOpen=true;world.setPaused(true);experienceDialog.replaceChildren();experienceDialog.showModal();mountSignal(experienceDialog,settings.lang,i=>{signalSelected=i;world.aimStation(i);},closeExperience,signalSelected);}
