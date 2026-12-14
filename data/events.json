@@ -1059,6 +1059,19 @@
         "he": "החור בשטיח: ביתן משחקים מעל קרקע מאדים, עם שטיח מוגבה, חתול מכושף ומעבר דרך רצפת השטיח.",
         "en": "The Hole in the Rug: an above-ground game pavilion with a raised rug, a wizard cat, and a passage through the rug floor."
       }
+    },
+    {
+      "id": "local-signal-20261214",
+      "kind": "concept_milestone",
+      "category": "TECHNOLOGY",
+      "subcategory": "SIGNAL_RECEPTION",
+      "complexity": 3,
+      "importance": 2,
+      "occurredAt": "2026-12-14T12:23:49+02:00",
+      "summary": {
+        "he": "קליטה מקומית: תחנת האזנה מעל הקרקע עם צלחת מתכווננת ומפת אותות להמחשה.",
+        "en": "Local Signal: an above-ground listening station with a steerable dish and an illustrative signal map."
+      }
     }
   ]
 }
