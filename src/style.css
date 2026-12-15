@@ -101,3 +101,6 @@ button{touch-action:manipulation}
 .time-cat-locate{border-color:#eab67b!important;background:#23314b!important;color:#f2c57e!important}
 .time-cat-key{pointer-events:auto;cursor:pointer;touch-action:manipulation}
 .time-cat-live{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.model-clinic-locate{border-color:#8be6d4!important;background:#20344a!important;color:#9df0dd!important}
+.model-clinic-key{pointer-events:auto;cursor:pointer;touch-action:manipulation}
+.model-clinic-live{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
