@@ -1098,6 +1098,19 @@
         "he": "תחנת הזמן של החתול: שלושה שעונים וחוגה שמחליפה את תצוגת המהדורה בחלון.",
         "en": "The Time Cat Station: three clocks and a dial that changes the edition displayed in the window."
       }
+    },
+    {
+      "id": "model-clinic-20261215",
+      "kind": "concept_milestone",
+      "category": "CREATIVE",
+      "subcategory": "MODEL_CLINIC",
+      "complexity": 3,
+      "importance": 2,
+      "occurredAt": "2026-12-15T20:41:00+02:00",
+      "summary": {
+        "he": "מרפאת הדגמים: חלון ראווה עם דגם מסתובב של המבנה על שולחן עבודה, מופעל בחוגת פליז.",
+        "en": "The Model Clinic: a display window with a rotating model of the building on a workbench, driven by a brass dial."
+      }
     }
   ]
 }

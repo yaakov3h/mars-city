@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "mode": "live",
-  "revision": 80,
+  "revision": 81,
   "foundedAt": "2026-09-30T01:22:49+03:00",
-  "lastUpdated": "2026-12-14T22:23:12+02:00",
+  "lastUpdated": "2026-12-15T20:41:00+02:00",
   "totalQuestions": 40,
   "districts": [
     {
@@ -660,6 +660,22 @@
           "q": 5,
           "r": 2,
           "foundedAt": "2026-12-14T22:23:12+02:00"
+        }
+      ]
+    },
+    {
+      "id": "district-model-clinic-20261215",
+      "category": "CREATIVE",
+      "q": 6,
+      "r": 3,
+      "demand": 1,
+      "questionCount": 0,
+      "foundedAt": "2026-12-15T20:41:00+02:00",
+      "plots": [
+        {
+          "q": 6,
+          "r": 3,
+          "foundedAt": "2026-12-15T20:41:00+02:00"
         }
       ]
     }
@@ -2330,6 +2346,28 @@
       "questionCount": 0,
       "createdAt": "2026-12-14T22:23:12+02:00",
       "lastUpdated": "2026-12-14T22:23:12+02:00"
+    },
+    {
+      "id": "b-model-clinic-20261215",
+      "districtId": "district-model-clinic-20261215",
+      "name": {
+        "he": "מרפאת הדגמים",
+        "en": "The Model Clinic"
+      },
+      "subcategory": "MODEL_CLINIC",
+      "q": 0,
+      "r": 0,
+      "plot": {
+        "q": 6,
+        "r": 3
+      },
+      "height": 12,
+      "width": 12,
+      "complexity": 3,
+      "activity": 1,
+      "questionCount": 0,
+      "createdAt": "2026-12-15T20:41:00+02:00",
+      "lastUpdated": "2026-12-15T20:41:00+02:00"
     }
   ],
   "creatures": [],
