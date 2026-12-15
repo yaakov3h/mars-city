@@ -64,6 +64,6 @@ it('ledger entry describes the above-ground rotunda beside the cafe, abstract an
  expect(ev.summary.he).toContain('כוכבי הסיפורים');expect(ev.summary.he).toContain('מעל הקרקע');expect(ev.summary.he).toContain('קפה החמצן');
  expect(ev.summary.he).toContain('מחכים לקבל צורה');
  expect(ev.summary.en).toContain('above ground');expect(ev.summary.en).toContain('waiting to take form');
- expect(state.revision).toBe(80);
- expect(state.buildings.at(-15)!.id).toBe(STORY_STARS_ID);expect(events.events.at(-15)!.id).toBe('story-stars-20261119');
+ expect(state.revision).toBe(81);
+ expect(state.buildings.at(-16)!.id).toBe(STORY_STARS_ID);expect(events.events.at(-16)!.id).toBe('story-stars-20261119');
 });
