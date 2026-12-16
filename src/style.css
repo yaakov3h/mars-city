@@ -104,3 +104,10 @@ button{touch-action:manipulation}
 .model-clinic-locate{border-color:#8be6d4!important;background:#20344a!important;color:#9df0dd!important}
 .model-clinic-key{pointer-events:auto;cursor:pointer;touch-action:manipulation}
 .model-clinic-live{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+
+.lost-found-locate{border-color:#f3c880!important;background:#15494a!important;color:#ffdc9a!important}
+.lost-found-key{pointer-events:auto;cursor:pointer;touch-action:manipulation}
+.lost-found-key:focus-visible{outline:2px solid #ffdc9a}
+.lost-found-live{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.lost-found-note{pointer-events:none;position:absolute;z-index:6;left:50%;bottom:112px;transform:translateX(-50%);width:max-content;max-width:min(78vw,420px);box-sizing:border-box;padding:.45rem .7rem;border-radius:.55rem;background:#192e35;color:#ffe7bb;border:1px solid #d6ad64;text-align:center;font-size:.82rem;line-height:1.45}
+.lost-found-note[hidden]{display:none}
