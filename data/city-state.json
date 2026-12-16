@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "mode": "live",
-  "revision": 81,
+  "revision": 82,
   "foundedAt": "2026-09-30T01:22:49+03:00",
-  "lastUpdated": "2026-12-15T20:41:00+02:00",
+  "lastUpdated": "2026-12-16T20:54:00+02:00",
   "totalQuestions": 40,
   "districts": [
     {
@@ -676,6 +676,22 @@
           "q": 6,
           "r": 3,
           "foundedAt": "2026-12-15T20:41:00+02:00"
+        }
+      ]
+    },
+    {
+      "id": "district-lost-found-20261216",
+      "category": "CREATIVE",
+      "q": 5,
+      "r": 3,
+      "demand": 1,
+      "questionCount": 0,
+      "foundedAt": "2026-12-16T20:54:00+02:00",
+      "plots": [
+        {
+          "q": 5,
+          "r": 3,
+          "foundedAt": "2026-12-16T20:54:00+02:00"
         }
       ]
     }
@@ -2368,6 +2384,28 @@
       "questionCount": 0,
       "createdAt": "2026-12-15T20:41:00+02:00",
       "lastUpdated": "2026-12-15T20:41:00+02:00"
+    },
+    {
+      "id": "b-lost-found-20261216",
+      "districtId": "district-lost-found-20261216",
+      "name": {
+        "he": "קיוסק אבידות ומציאות",
+        "en": "Lost & Found Kiosk"
+      },
+      "subcategory": "LOST_FOUND",
+      "q": 0,
+      "r": 0,
+      "plot": {
+        "q": 5,
+        "r": 3
+      },
+      "height": 4.8,
+      "width": 5.9,
+      "complexity": 1,
+      "activity": 1,
+      "questionCount": 0,
+      "createdAt": "2026-12-16T20:54:00+02:00",
+      "lastUpdated": "2026-12-16T20:54:00+02:00"
     }
   ],
   "creatures": [],
