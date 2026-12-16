@@ -1111,6 +1111,19 @@
         "he": "מרפאת הדגמים: חלון ראווה עם דגם מסתובב של המבנה על שולחן עבודה, מופעל בחוגת פליז.",
         "en": "The Model Clinic: a display window with a rotating model of the building on a workbench, driven by a brass dial."
       }
+    },
+    {
+      "id": "lost-found-20261216",
+      "kind": "concept_milestone",
+      "category": "CREATIVE",
+      "subcategory": "LOST_FOUND",
+      "complexity": 1,
+      "importance": 1,
+      "occurredAt": "2026-12-16T20:54:00+02:00",
+      "summary": {
+        "he": "קיוסק אבידות ומציאות עם פעמון ומגירת פריטים בדיוניים.",
+        "en": "A lost-and-found kiosk with a brass bell and a drawer of fictional items."
+      }
     }
   ]
 }
