@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "mode": "live",
-  "revision": 82,
+  "revision": 83,
   "foundedAt": "2026-09-30T01:22:49+03:00",
-  "lastUpdated": "2026-12-16T20:54:00+02:00",
+  "lastUpdated": "2026-12-16T22:41:00+02:00",
   "totalQuestions": 40,
   "districts": [
     {
@@ -692,6 +692,22 @@
           "q": 5,
           "r": 3,
           "foundedAt": "2026-12-16T20:54:00+02:00"
+        }
+      ]
+    },
+    {
+      "id": "district-professions-exhibit-20261216",
+      "category": "ENGINEERING",
+      "q": 5,
+      "r": 4,
+      "demand": 1,
+      "questionCount": 0,
+      "foundedAt": "2026-12-16T22:41:00+02:00",
+      "plots": [
+        {
+          "q": 5,
+          "r": 4,
+          "foundedAt": "2026-12-16T22:41:00+02:00"
         }
       ]
     }
@@ -2406,6 +2422,28 @@
       "questionCount": 0,
       "createdAt": "2026-12-16T20:54:00+02:00",
       "lastUpdated": "2026-12-16T20:54:00+02:00"
+    },
+    {
+      "id": "b-professions-exhibit-20261216",
+      "districtId": "district-professions-exhibit-20261216",
+      "name": {
+        "he": "מעבדות מאדים",
+        "en": "Mars Labs"
+      },
+      "subcategory": "PROFESSIONS_EXHIBIT",
+      "q": 0,
+      "r": 0,
+      "plot": {
+        "q": 5,
+        "r": 4
+      },
+      "height": 5.7,
+      "width": 10,
+      "complexity": 2,
+      "activity": 1,
+      "questionCount": 0,
+      "createdAt": "2026-12-16T22:41:00+02:00",
+      "lastUpdated": "2026-12-16T22:41:00+02:00"
     }
   ],
   "creatures": [],

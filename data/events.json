@@ -1124,6 +1124,19 @@
         "he": "קיוסק אבידות ומציאות עם פעמון ומגירת פריטים בדיוניים.",
         "en": "A lost-and-found kiosk with a brass bell and a drawer of fictional items."
       }
+    },
+    {
+      "id": "professions-exhibit-20261216",
+      "kind": "concept_milestone",
+      "category": "ENGINEERING",
+      "subcategory": "PROFESSIONS_EXHIBIT",
+      "complexity": 2,
+      "importance": 2,
+      "occurredAt": "2026-12-16T22:41:00+02:00",
+      "summary": {
+        "he": "מעבדות מאדים: תצוגה בדיונית עם שישה דגמים שאפשר לגלות.",
+        "en": "Mars Labs: a fictional exhibition with six interactive models."
+      }
     }
   ]
 }
