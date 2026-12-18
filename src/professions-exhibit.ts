@@ -69,8 +69,43 @@ export function buildProfessions(root:T.Group, world:World){
    for(const dx of [-.6,.6])box(.14,.20,.16,brass,dx,.14,-.1,p);
   }else if(spec.id==='rover'){
    box(1.82,.15,1.28,ink,0,.18,0,p);const crater=ring(.33,.065,rose,.34,.28,-.05,p);crater.rotation.x=-Math.PI/2;
-   const points=[V(-.67,.31,.49),V(-.28,.31,.39),V(-.15,.31,-.26),V(.29,.31,-.48),V(.75,.31,-.42)];for(let j=1;j<points.length;j++)line(points[j-1],points[j],.028,lit,p);
-   box(.40,.20,.26,skin,-.47,.39,.43,p);for(const side of [-1,1])for(const dx of [-.13,.13])orb(.08,hi,-.47+dx,.32,.43+side*.15,p);box(.04,.27,.04,brass,-.49,.57,.43,p);orb(.062,lit,-.49,.71,.43,p);
+   const points=[V(-.65,.31,.45),V(-.29,.31,.39),V(-.17,.31,-.25),V(.25,.31,-.49),V(.61,.31,-.46)];
+   const lengths=points.slice(1).map((v,i)=>v.distanceTo(points[i])),distance=lengths.reduce((a,b)=>a+b,0);
+   const reached=lit,waiting=mat('#426c62');
+   const trail=points.slice(1).map((v,i)=>line(points[i],v,.025,waiting,p));
+   const rover=new T.Group();rover.name='labs-sample-rover';rover.userData.phase=0;p.add(rover);
+   box(.38,.17,.25,skin,0,.135,0,rover);box(.32,.065,.24,teal,0,.242,0,rover);
+   for(const side of [-1,1])for(const x of [-.125,.125])orb(.077,hi,x,.068,side*.138,rover);
+   box(.04,.22,.04,brass,-.10,.33,.04,rover);orb(.063,lit,-.10,.47,.04,rover);
+   const arm=new T.Group();arm.name='labs-sample-arm';arm.position.set(.13,.21,0);rover.add(arm);
+   box(.25,.041,.048,brass,.11,0,0,arm);orb(.047,brass,.235,0,0,arm);
+   const vial=orb(.079,light('#ffd17a'),.015,.33,.07,rover);vial.name='labs-sample-capsule';vial.scale.set(.68,1.03,.68);
+   const dock=ring(.112,.023,brass,.704,.282,-.43,p);dock.rotation.x=-Math.PI/2;
+   rover.traverse(o=>{o.userData.noMerge=true;});trail.forEach(o=>{o.userData.noMerge=true;});
+   const place=(fraction:number)=>{
+    let d=fraction*distance,i=0;while(i<lengths.length-1&&d>lengths[i]){d-=lengths[i++];}
+    rover.position.lerpVectors(points[i],points[i+1],Math.min(1,d/lengths[i]));rover.position.y=.259;
+    rover.rotation.y=-Math.atan2(points[i+1].z-points[i].z,points[i+1].x-points[i].x);
+    trail.forEach((o,j)=>{const color=j<i||fraction===1?reached:waiting;if(o.material!==color)o.material=color;});
+   };
+   let frame=0;
+   const pose=(t:number)=>{
+    place(Math.min(1,t/2.45));const u=T.MathUtils.clamp((t-2.45)/1.4,0,1);arm.rotation.z=-Math.sin(Math.PI*u)*1.07;
+    vial.visible=t>=3.31;
+   };
+   root.userData.sampleStage='idle';pose(0);
+   root.userData.runSample=(reduced:boolean)=>{
+    if(root.userData.sampleStage==='driving'||root.userData.sampleStage==='sampling')return;
+    cancelAnimationFrame(frame);
+    if(reduced){pose(3.85);root.userData.sampleStage='done';return;}
+    pose(0);root.userData.sampleStage='driving';const start=performance.now();
+    const tick=(now:number)=>{
+     if(!root.parent)return;const t=(now-start)/1000;
+     pose(Math.min(t,3.85));root.userData.sampleStage=t<2.45?'driving':t<3.85?'sampling':'done';
+     if(t<3.85)frame=requestAnimationFrame(tick);
+    };frame=requestAnimationFrame(tick);
+   };
+
   }else{
    for(let j=0;j<3;j++){const block=box(.43,.64+j*.11,.27,[skin,hi,rose][j],(j-1)*.55,.44,.10,p);block.rotation.z=(j-1)*-.15;for(let k=0;k<3;k++)box(.27,.038,.03,j===1?white:hi,(j-1)*.55,.29+k*.16,.253,p);}
    box(1.76,.14,.64,brass,0,.12,.06,p);
