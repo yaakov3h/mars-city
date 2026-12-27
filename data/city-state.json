@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "mode": "live",
-  "revision": 83,
+  "revision": 89,
   "foundedAt": "2026-09-30T01:22:49+03:00",
-  "lastUpdated": "2026-12-16T22:41:00+02:00",
+  "lastUpdated": "2026-12-24T19:52:03+02:00",
   "totalQuestions": 40,
   "districts": [
     {
@@ -155,6 +155,11 @@
           "q": -5,
           "r": -2,
           "foundedAt": "2026-10-26T20:45:00+02:00"
+        },
+        {
+          "q": -5,
+          "r": -1,
+          "foundedAt": "2026-12-24T19:52:03+02:00"
         }
       ]
     },
@@ -527,6 +532,11 @@
           "q": 6,
           "r": 2,
           "foundedAt": "2026-12-03T06:00:00+02:00"
+        },
+        {
+          "q": 4,
+          "r": 3,
+          "foundedAt": "2026-12-24T19:52:03+02:00"
         }
       ]
     },
@@ -708,6 +718,16 @@
           "q": 5,
           "r": 4,
           "foundedAt": "2026-12-16T22:41:00+02:00"
+        },
+        {
+          "q": 4,
+          "r": 4,
+          "foundedAt": "2026-12-24T19:52:03+02:00"
+        },
+        {
+          "q": 3,
+          "r": 4,
+          "foundedAt": "2026-12-24T19:52:03+02:00"
         }
       ]
     }
@@ -2444,6 +2464,116 @@
       "questionCount": 0,
       "createdAt": "2026-12-16T22:41:00+02:00",
       "lastUpdated": "2026-12-16T22:41:00+02:00"
+    },
+    {
+      "id": "b-catlish-20261224",
+      "districtId": "district-learning-quarter-20261206",
+      "name": {
+        "he": "קטליש: מגדל האנגלית",
+        "en": "Catlish: English Tower"
+      },
+      "subcategory": "ENGLISH_WORKSHOP",
+      "q": 0,
+      "r": 0,
+      "plot": {
+        "q": -3,
+        "r": -1
+      },
+      "height": 34,
+      "width": 15,
+      "complexity": 5,
+      "activity": 1,
+      "questionCount": 0,
+      "createdAt": "2026-12-24T19:52:03+02:00",
+      "lastUpdated": "2026-12-24T19:52:03+02:00"
+    },
+    {
+      "id": "b-opticat-20261224",
+      "districtId": "district-professions-exhibit-20261216",
+      "name": {
+        "he": "אופטיקאט: ביתן המנסרה",
+        "en": "Opticat: Prism Pavilion"
+      },
+      "subcategory": "OPTICS_PAVILION",
+      "q": 0,
+      "r": 0,
+      "plot": {
+        "q": 4,
+        "r": 4
+      },
+      "height": 14,
+      "width": 13,
+      "complexity": 3,
+      "activity": 1,
+      "questionCount": 0,
+      "createdAt": "2026-12-24T19:52:03+02:00",
+      "lastUpdated": "2026-12-24T19:52:03+02:00"
+    },
+    {
+      "id": "b-crossing-hall-20261224",
+      "districtId": "district-twin-castles-20261203",
+      "name": {
+        "he": "היכל המעבר",
+        "en": "Crossing Hall"
+      },
+      "subcategory": "CROSSING_HALL",
+      "q": 0,
+      "r": 0,
+      "plot": {
+        "q": 4,
+        "r": 3
+      },
+      "height": 14,
+      "width": 13,
+      "complexity": 3,
+      "activity": 1,
+      "questionCount": 0,
+      "createdAt": "2026-12-24T19:52:03+02:00",
+      "lastUpdated": "2026-12-24T19:52:03+02:00"
+    },
+    {
+      "id": "b-cat-courtyard-20261224",
+      "districtId": "district-codesign-20260930",
+      "name": {
+        "he": "חצר החתולים",
+        "en": "Cat Courtyard"
+      },
+      "subcategory": "CAT_RESIDENCES",
+      "q": 0,
+      "r": 0,
+      "plot": {
+        "q": -5,
+        "r": -1
+      },
+      "height": 9.3,
+      "width": 14.9,
+      "complexity": 3,
+      "activity": 1,
+      "questionCount": 0,
+      "createdAt": "2026-12-24T19:52:03+02:00",
+      "lastUpdated": "2026-12-24T19:52:03+02:00"
+    },
+    {
+      "id": "b-chain-cylinder-20261224",
+      "districtId": "district-professions-exhibit-20261216",
+      "name": {
+        "he": "מעבדת השרשרת",
+        "en": "Chain Lab"
+      },
+      "subcategory": "KINETIC_EXHIBIT",
+      "q": 0,
+      "r": 0,
+      "plot": {
+        "q": 3,
+        "r": 4
+      },
+      "height": 17.9,
+      "width": 14.6,
+      "complexity": 3,
+      "activity": 1,
+      "questionCount": 0,
+      "createdAt": "2026-12-24T19:52:03+02:00",
+      "lastUpdated": "2026-12-24T19:52:03+02:00"
     }
   ],
   "creatures": [],
@@ -2511,8 +2641,11 @@
     }
   ],
   "mosaic": {
-    "tiles": 5,
+    "tiles": 6,
     "segmentCapacity": 7,
+    "additionalTileDates": [
+      "2026-12-24T19:52:03+02:00"
+    ],
     "hexes": [
       {
         "q": 0,
