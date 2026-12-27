@@ -1137,6 +1137,71 @@
         "he": "מעבדות מאדים: תצוגה בדיונית עם שישה דגמים שאפשר לגלות.",
         "en": "Mars Labs: a fictional exhibition with six interactive models."
       }
+    },
+    {
+      "id": "catlish-20261224",
+      "kind": "concept_milestone",
+      "category": "PERSONAL_PROJECTS",
+      "subcategory": "ENGLISH_WORKSHOP",
+      "complexity": 5,
+      "importance": 4,
+      "occurredAt": "2026-12-24T19:52:03+02:00",
+      "summary": {
+        "he": "מגדל אנגלית מעל הקרקע עם שלוש קומות לקריאה, כתיבה ודיבור, ליד מעבדת המתמטיקה.",
+        "en": "An above-ground English tower beside the Math Lab, with floors for reading, writing and speaking."
+      }
+    },
+    {
+      "id": "opticat-20261224",
+      "kind": "concept_milestone",
+      "category": "ENGINEERING",
+      "subcategory": "OPTICS_PAVILION",
+      "complexity": 3,
+      "importance": 3,
+      "occurredAt": "2026-12-24T19:52:03+02:00",
+      "summary": {
+        "he": "ביתן מנסרה שממחיש פיצול של אור לבן, ותוספת מעגל חשמלי ללוח הקיים במעבדות מאדים.",
+        "en": "A prism pavilion that shows white light spreading into a spectrum, and a circuit added to the existing Mars Labs board."
+      }
+    },
+    {
+      "id": "crossing-hall-20261224",
+      "kind": "concept_milestone",
+      "category": "PERSONAL_PROJECTS",
+      "subcategory": "CROSSING_HALL",
+      "complexity": 3,
+      "importance": 3,
+      "occurredAt": "2026-12-24T19:52:03+02:00",
+      "summary": {
+        "he": "היכל פתוח מעל הקרקע עם ארבעה דגלים ומפת מעבר, תחנה נפרדת במסלול הרובע של הטירות התאומות.",
+        "en": "An open-air hall with four banners and a crossing map, a separate stop on the Twin Castles district route."
+      }
+    },
+    {
+      "id": "cat-courtyard-20261224",
+      "kind": "concept_milestone",
+      "category": "CREATIVE",
+      "subcategory": "CAT_RESIDENCES",
+      "complexity": 3,
+      "importance": 3,
+      "occurredAt": "2026-12-24T19:52:03+02:00",
+      "summary": {
+        "he": "חצר משותפת עם בתי חתולים מסוגים שונים ותצוגת פנים, לצד מגדל הגירוד הקיים.",
+        "en": "A shared courtyard with different cat residences and cutaway interiors, alongside the existing scratching tower."
+      }
+    },
+    {
+      "id": "chain-cylinder-20261224",
+      "kind": "concept_milestone",
+      "category": "ENGINEERING",
+      "subcategory": "KINETIC_EXHIBIT",
+      "complexity": 3,
+      "importance": 3,
+      "occurredAt": "2026-12-24T19:52:03+02:00",
+      "summary": {
+        "he": "מעבדה גלילית עם כדור נע בתוך מיצב קינטי.",
+        "en": "A cylindrical lab with a swinging ball in a kinetic exhibit."
+      }
     }
   ]
 }
