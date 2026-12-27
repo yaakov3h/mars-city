@@ -20,7 +20,7 @@ function placard(text:string,w:number,h:number,color:string,font=58){
  q.fillStyle=color;q.font=`bold ${font}px Arial`;q.textAlign='center';q.textBaseline='middle';q.direction='rtl';q.fillText(text,c.width/2,c.height/2,c.width-38);
  const tex=new T.CanvasTexture(c);tex.colorSpace=T.SRGBColorSpace;const m=new T.MeshBasicMaterial({map:tex});m.userData.preserveRealismSurface=true;return new T.Mesh(new T.PlaneGeometry(w,h),m);
 }
-export function buildProfessions(root:T.Group, world:World){
+export function buildProfessions(root:T.Group, world:World,showVoltcat=false){
  const mat=(color:string,metalness=.18)=>{const m=new T.MeshStandardMaterial({color,roughness:.66,metalness});m.userData.preserveRealismSurface=true;return m;};
  const light=(color:string)=>{const m=new T.MeshBasicMaterial({color});m.userData.preserveRealismSurface=true;return m;};
  const skin=mat('#e5d2ab'),teal=mat('#2b857e'),ink=mat('#293a56'),brass=mat('#da9c56',.38),ice=light('#c6ffed'),rose=mat('#d17a87'),white=mat('#fff2d9',.04);
@@ -67,6 +67,14 @@ export function buildProfessions(root:T.Group, world:World){
    const panel=new T.Group();panel.rotation.x=-.20;panel.position.set(0,.5,.07);p.add(panel);box(1.82,.94,.09,ink,0,0,0,panel);
    for(const yy of [-.24,0,.24]){box(1.42,.04,.033,lit,0,yy,.062,panel);orb(.073,lit,-.63,yy,.12,panel);box(.22,.14,.07,brass,.20,yy,.08,panel);box(.23,.16,.13,hi,.65,yy,.11,panel);}
    for(const dx of [-.6,.6])box(.14,.20,.16,brass,dx,.14,-.1,p);
+   if(showVoltcat){
+    const lampOn=light('#8affe0'),lampOff=mat('#30514e'),lamps:T.Mesh[]=[];
+    const toggle=box(.29,.09,.09,brass,-.72,-.355,.135,panel);toggle.name='voltcat-switch';
+    for(const x of [-.34,.06,.46]){const bulb=orb(.07,lampOff,x,-.355,.139,panel);bulb.userData.noMerge=true;lamps.push(bulb);}
+    toggle.userData.noMerge=true;root.userData.voltcatOn=false;
+    root.userData.setVoltcat=(on:boolean)=>{root.userData.voltcatOn=on;toggle.rotation.z=on?0:.43;for(const lamp of lamps)lamp.material=on?lampOn:lampOff;};
+    root.userData.setVoltcat(false);
+   }
   }else if(spec.id==='rover'){
    box(1.82,.15,1.28,ink,0,.18,0,p);const crater=ring(.33,.065,rose,.34,.28,-.05,p);crater.rotation.x=-Math.PI/2;
    const points=[V(-.65,.31,.45),V(-.29,.31,.39),V(-.17,.31,-.25),V(.25,.31,-.49),V(.61,.31,-.46)];

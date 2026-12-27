@@ -142,7 +142,7 @@ export function addIsraelMapTable(world:World):MapTable{
   let raf=0,last=performance.now(),disposed=false;
   const loop=()=>{if(disposed)return;raf=requestAnimationFrame(loop);const now=performance.now();update(Math.min((now-last)/1000,.1));last=now};
   rebuild();update(0);world.scene.add(group);loop();
-  void loadLive().then(applyPayload);
+  void loadLive().then(p=>{if(!disposed)applyPayload(p)});
   const refresh=setInterval(()=>{void loadLive().then(p=>{if(!disposed)applyPayload(p)})},15*60*1000);
-  return{group,stats:()=>({aircraft:dots.length,frames,avgUpdateMs:frames?totalMs/frames:0,live,fetchedAt}),dispose(){disposed=true;cancelAnimationFrame(raf);clearInterval(refresh);for(const l of labels)l.dispose();world.scene.remove(group);group.traverse(o=>{if(o instanceof THREE.Mesh){o.geometry.dispose();const m=o.material as THREE.MeshBasicMaterial;m.map?.dispose();m.dispose()}});texPack.tex.dispose();dotTex.dispose()}};
+  return{group,stats:()=>({aircraft:dots.length,frames,avgUpdateMs:frames?totalMs/frames:0,live,fetchedAt}),dispose(){disposed=true;cancelAnimationFrame(raf);clearInterval(refresh);for(const l of labels){group.remove(l);l.dispose()}labels.length=0;world.scene.remove(group);const materials=new Set<THREE.Material>();const textures=new Set<THREE.Texture>([texPack.tex,dotTex]);group.traverse(o=>{if(o instanceof THREE.Mesh||o instanceof THREE.Points){o.geometry.dispose();for(const m of Array.isArray(o.material)?o.material:[o.material]){materials.add(m);const map=(m as THREE.MeshBasicMaterial).map;if(map instanceof THREE.Texture)textures.add(map)}}});for(const m of materials)m.dispose();for(const t of textures)t.dispose()}};
 }

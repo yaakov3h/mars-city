@@ -146,3 +146,26 @@ button{touch-action:manipulation}
 
 .city-drawer-panel[inert]{pointer-events:none}
 .city-drawer-place svg{width:16px;height:16px}
+
+.catlish-lessons{display:grid;gap:8px}.catlish-lessons details{background:#182d36;border:1px solid #526963;border-radius:7px;padding:6px 10px}.catlish-lessons summary{cursor:pointer;color:#b9eee3;min-height:34px;align-content:center}.catlish-lessons summary:focus-visible{outline:2px solid #71ddce;outline-offset:3px}.catlish-lessons p{font-size:1rem;color:#ffe1ac;margin:5px 0}.catlish-lessons small{display:block;color:#c8d4d7;margin-bottom:5px}
+
+.teder-channels button{background:#183b40;color:#ece1c0;border:1px solid #61877a;border-radius:6px;padding:7px 10px;margin:3px;min-height:42px}.teder-channels button[aria-pressed=true]{background:#277776;color:white}.teder-channels p{margin:8px 0 0}
+
+.heritage-description{display:grid;gap:.55rem;line-height:1.5}.heritage-description p{margin:0}.heritage-description strong{color:var(--text)}
+
+.storyboard-actions{display:flex;flex-wrap:wrap;gap:.35rem}.storyboard-actions button{border:1px solid var(--border);background:var(--panel2);color:var(--text);min-height:42px;padding:.4rem .68rem}.storyboard-actions button[aria-pressed=true]{border-color:var(--accent);color:var(--bright)}
+
+/* 27.12 owner instruction: interior buttons and entry removed; exteriors unchanged. */
+body.no-interiors :is(.underground-ui,.mosaic-chamber-ui,.review-underground,.review-pad,.hearth-map-link,.hearth-enter-cue,.rug-locate,.rug-cue,.rug-panel,.rug-look-hint,.signal-locate,.signal-key-access,.time-cat-key,.time-cat-locate,.model-clinic-key,.model-clinic-locate,.lost-found-key,.lost-found-locate,.lost-found-note,.professions-game,.professions-locate,.professions-note,.professions-controls,.professions-actions,.professions-options,.professions-sample,.workshop-locate,.culture-menu,.experience-dialog){display:none!important}
+
+/* 27.12 owner instruction: the city is visual only. Only the required flight-data credit stays. */
+body.visual-only .shell{display:block;max-width:none;min-height:100dvh}
+body.visual-only .rail,body.visual-only .topbar,body.visual-only .hero-title,body.visual-only .hero-subtitle,body.visual-only .eyebrow,body.visual-only .hero-actions,body.visual-only .hero-mars-clock,body.visual-only .world-bottom,body.visual-only .content,body.visual-only #detail,body.visual-only .city-drawer,body.visual-only .city-drawer-toggle,body.visual-only .city-drawer-panel,body.visual-only .catalog-preview-toggle,body.visual-only .district-grid{display:none!important}
+body.visual-only .main{min-height:100dvh}
+body.visual-only .hero{padding:0;margin:0;background:none;border:0;min-height:0}
+body.visual-only #world-wrap{height:100dvh;min-height:100dvh;border:0;border-radius:0;margin:0}
+body.visual-only #world{width:100%;height:100%}
+body.visual-only .flight-credit{position:fixed;inset:auto auto 6px 8px;z-index:6;margin:0;padding:0;font-size:9px;opacity:.55}
+/* Visual-only city: the canvas and the required flight-data credit are the only things left. */
+body.visual-only .shell> *:not(.main),body.visual-only .main> *:not(#world-wrap),body.visual-only #world-wrap> *:not(#world){display:none!important}
+body.visual-only #flight-credit{position:fixed;left:8px;bottom:6px;z-index:6;margin:0;padding:0;font-size:9px;opacity:.6;display:flex!important}
