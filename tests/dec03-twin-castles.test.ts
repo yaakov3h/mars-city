@@ -22,7 +22,7 @@ it('places the Twin Castles on their own free plot in their own district, with a
  expect(others.has(mine)).toBe(false);
  for(const held of ['-3,6','0,2','0,-5','0,-4'])expect(mine).not.toBe(held);
  const sd=state.districts.find(d=>d.id==='district-twin-castles-20261203')!;
- expect(sd.plots!.map(p=>k(p))).toEqual(['6,2']);
+ expect(sd.plots!.map(p=>k(p))).toEqual(['6,2','4,3']);
  expect(state.districts.filter(d=>d.id.includes('twin-castles'))).toHaveLength(1);
 });
 it('sits on buildable ground and clears the model-random rocks',()=>{
@@ -50,6 +50,6 @@ it('ledger entry is one Twin Castles building, above ground, abstract',()=>{
  expect(ev.summary.he).toContain('הטירות התאומות');expect(ev.summary.he).toContain('מעל הקרקע');
  expect(ev.summary.en).toContain('above ground');expect(ev.summary.en).toContain('Twin Castles');
  expect(events.events.filter(e=>e.id==='twin-castles-20261203')).toHaveLength(1);
- expect(state.revision).toBe(83);
- expect(state.buildings.at(-12)!.id).toBe(TWIN_CASTLES_ID);expect(events.events.at(-12)!.id).toBe('twin-castles-20261203');
+ expect(state.revision).toBe(89);
+ expect(state.buildings.at(-17)!.id).toBe(TWIN_CASTLES_ID);expect(events.events.at(-17)!.id).toBe('twin-castles-20261203');
 });
