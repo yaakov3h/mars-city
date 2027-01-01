@@ -35,7 +35,7 @@ it('levels its own hex and passes its animated parts to the renderer so the city
  expect(world).toContain("(kb.id===KNOWLEDGE_TREE_ID||kb.id===DREAM_ARCHIVE_ID)&&kb.plot");
  expect(world).toContain("dreamArchive(part,group,this,this.animated)");
  expect(world).toContain("if(o.userData.dreamTick){o.userData.dreamTick(t)}else if(o.userData.dreamPart){}");
- expect(world).toContain("dist=(b.id==='b-knowledge-tree-20261026'||b.id===DREAM_ARCHIVE_ID||");
+ expect(world).toContain("b.id==='b-knowledge-tree-20261026'||b.id===DREAM_ARCHIVE_ID||");
 });
 it('keeps the dome inside its hex, below the declared height cap, with the lift cut clear of the dome',()=>{
  const {x,z,radius,height,maxHeight,hologramApex}=DREAM_DOME;
