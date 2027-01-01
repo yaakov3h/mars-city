@@ -37,9 +37,9 @@ it('adds one abstract ledger entry and bumps the revision',()=>{
  expect(ev.occurredAt).toBe(state.buildings.find(here)!.createdAt);
  expect(ev.summary.he).toContain('מגדלור');
  expect(events.events.filter(e=>e.id==='visitors-lighthouse-20270101')).toHaveLength(1);
- expect(state.revision).toBe(91);
- expect(state.buildings.at(-2)!.id).toBe(VISITORS_LIGHTHOUSE_ID);
- expect(events.events.at(-2)!.id).toBe('visitors-lighthouse-20270101');
+ expect(state.revision).toBe(92);
+ expect(state.buildings.at(-3)!.id).toBe(VISITORS_LIGHTHOUSE_ID);
+ expect(events.events.at(-3)!.id).toBe('visitors-lighthouse-20270101');
  expect(state.totalQuestions).toBe(40);
 });
 it('carries no private names, workplace words or links',()=>{

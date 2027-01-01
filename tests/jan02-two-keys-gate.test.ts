@@ -44,11 +44,11 @@ it('adds one abstract ledger entry and bumps the revision',()=>{
  expect(ev.occurredAt).toBe(state.buildings.find(here)!.createdAt);
  expect(ev.summary.he).toContain('מפתחות');
  expect(events.events.filter(e=>e.id==='two-keys-gate-20270102')).toHaveLength(1);
- expect(state.revision).toBe(91);
- expect(state.buildings.at(-1)!.id).toBe(TWO_KEYS_GATE_ID);
- expect(events.events.at(-1)!.id).toBe('two-keys-gate-20270102');
+ expect(state.revision).toBe(92);
+ expect(state.buildings.at(-2)!.id).toBe(TWO_KEYS_GATE_ID);
+ expect(events.events.at(-2)!.id).toBe('two-keys-gate-20270102');
  expect(state.totalQuestions).toBe(40);
- expect(state.buildings).toHaveLength(87);
+ expect(state.buildings).toHaveLength(79);
 });
 it('carries no private names, workplace words or links',()=>{
  expect(src).not.toMatch(/יעקב|אלון|נועה|גפן|Noa|emblem|להבים|כוכב כחול|logo|https?:\/\//i);

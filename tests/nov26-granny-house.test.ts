@@ -51,6 +51,6 @@ it('ledger entry is one Story Stars building, above ground, abstract',()=>{
  expect(ev.summary.he).toContain('בית סבתא');expect(ev.summary.he).toContain('מעל הקרקע');
  expect(ev.summary.en).toContain('above ground');expect(ev.summary.en).toContain('Granny House');
  expect(events.events.filter(e=>e.id==='granny-house-20261126')).toHaveLength(1);
- expect(state.revision).toBe(91);
- expect(state.buildings.at(-23)!.id).toBe(GRANNY_HOUSE_ID);expect(events.events.at(-23)!.id).toBe('granny-house-20261126');
+ expect(state.revision).toBe(92);
+ expect(state.buildings.at(-24)!.id).toBe(GRANNY_HOUSE_ID);expect(events.events.at(-24)!.id).toBe('granny-house-20261126');
 });
