@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "mode": "live",
-  "revision": 89,
+  "revision": 90,
   "foundedAt": "2026-09-30T01:22:49+03:00",
-  "lastUpdated": "2026-12-24T19:52:03+02:00",
+  "lastUpdated": "2027-01-01T18:26:00+02:00",
   "totalQuestions": 40,
   "districts": [
     {
@@ -2574,6 +2574,28 @@
       "questionCount": 0,
       "createdAt": "2026-12-24T19:52:03+02:00",
       "lastUpdated": "2026-12-24T19:52:03+02:00"
+    },
+    {
+      "id": "b-visitors-lighthouse-20270101",
+      "districtId": "district-tools-blog-20261004",
+      "name": {
+        "he": "מגדלור המבקרים",
+        "en": "The Visitors' Lighthouse"
+      },
+      "subcategory": "VISITOR_COUNTER",
+      "q": -3,
+      "r": -2,
+      "plot": {
+        "q": -3,
+        "r": -2
+      },
+      "height": 26.4,
+      "width": 11.2,
+      "complexity": 3,
+      "activity": 1,
+      "questionCount": 0,
+      "createdAt": "2027-01-01T18:26:00+02:00",
+      "lastUpdated": "2027-01-01T18:26:00+02:00"
     }
   ],
   "creatures": [],

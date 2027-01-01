@@ -1202,6 +1202,19 @@
         "he": "מעבדה גלילית עם כדור נע בתוך מיצב קינטי.",
         "en": "A cylindrical lab with a swinging ball in a kinetic exhibit."
       }
+    },
+    {
+      "id": "visitors-lighthouse-20270101",
+      "kind": "concept_milestone",
+      "category": "CREATIVE",
+      "subcategory": "VISITOR_COUNTER",
+      "complexity": 3,
+      "importance": 2,
+      "occurredAt": "2027-01-01T18:26:00+02:00",
+      "summary": {
+        "he": "מגדלור צבעוני שמראה את מספר המבקרים בעיר: פנס מסתובב בראש, חתול עם משקפת ותרשים עמודות שמטפס סביב המגדל.",
+        "en": "A colourful lighthouse that shows how many visitors the city has: a turning lantern on top, a cat with binoculars and a bar chart climbing the tower."
+      }
     }
   ]
 }
