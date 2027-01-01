@@ -6,20 +6,19 @@ import {MOTIF_QUARTER,PILOT_GALLERY} from '../src/nov06-motif-quarter';
 import source from '../src/nov06-motif-quarter.ts?raw';
 import world from '../src/world.ts?raw';
 import main from '../src/main.ts?raw';
-it('registers nine motif houses with five floors each on free rock-free plots',()=>{
+it('keeps the nine houses as data but consolidates them into the glass hall on the map',()=>{
  expect(MOTIF_QUARTER).toHaveLength(9);
  expect(MOTIF_QUARTER.flatMap(m=>m.floors)).toHaveLength(45);
  expect(validateState(state as any)).toEqual([]);
  const mine=new Set(MOTIF_QUARTER.map(m=>m.id));
- for(const m of MOTIF_QUARTER){
-  const b=state.buildings.find(b=>b.id===m.id)!;expect(b.plot).toEqual(m.plot);expect(buildable(m.plot.q,m.plot.r)).toBe(true);
-  const [x,z]=hex(m.plot.q,m.plot.r,10);
-  for(let i=0;i<360;i++)expect(Math.hypot(x-(random('rx'+i)-.5)*230,z-(random('rz'+i)-.5)*230)).toBeGreaterThan(10+.16+random('rs'+i)*1.35);
- }
- expect(state.buildings.filter(b=>mine.has(b.id))).toHaveLength(9);
- expect(state.districts.find(d=>d.id==='district-motif-quarter-20261106')!.plots).toHaveLength(9);
- const reserved=[[-3,6],[0,2],[0,-5],[0,-4]];
- for(const [q,r] of reserved)expect(MOTIF_QUARTER.some(m=>m.plot.q===q&&m.plot.r===r)).toBe(false);
+ expect(state.buildings.filter(b=>mine.has(b.id))).toHaveLength(0);
+ expect(state.districts.some(d=>d.id==='district-motif-quarter-20261106')).toBe(false);
+ const hall=state.buildings.find(b=>b.id==='b-glass-hall-20270102')!;
+ expect(hall.plot).toEqual({q:0,r:-5});
+ expect(hall.districtId).toBe('district-hall-junction-20270102');
+ expect(buildable(0,-5)).toBe(true);
+ const here=state.districts.flatMap(d=>districtPlots(d as any)).filter(p=>p.q===0&&p.r===-5);
+ expect(here).toHaveLength(1);
 });
 it('keeps every migrated motif name and house name on a floor sign',()=>{
  for(const m of MOTIF_QUARTER){expect(source).toContain(m.he);for(const f of m.floors)expect(source).toContain(f.he);}
