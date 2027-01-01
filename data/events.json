@@ -1228,6 +1228,19 @@
     "he": "שער שני המפתחות: קשת אחת פשוטה בין שני עמודים, חתול מכל צד מחזיק מפתח, ואבן ראשה עם חור מנעול. השער נפתח רק כששני המפתחות מסתובבים יחד. מעל הקרקע, ויזואלי בלבד.",
     "en": "The Gate of the Two Keys: one plain arch between two pillars, a cat on each side holding a key, and a keystone with a keyhole. The gate opens only when both keys turn together. Above ground, visual only."
    }
+  },
+  {
+   "id": "glass-hall-20270102",
+   "category": "CREATIVE",
+   "importance": 3,
+   "complexity": 4,
+   "occurredAt": "2027-01-01T20:00:00+02:00",
+   "summary": {
+    "he": "היכל המוטיבים: בניין זכוכית אחד שברצפתו מפת אזורים צבעונית ועליה 45 המיניאטורות של חדרי רובע המוטיבים. תשעת הבתים עברו לתוכו והמגרשים שלהם חזרו לחול. ויזואלי בלבד.",
+    "en": "The Hall of Motifs: one glass building whose floor is a colour-zoned map carrying the 45 miniatures of the motif quarter rooms. The nine houses moved inside and their plots returned to sand. Visual only."
+   },
+   "kind": "CREATIVE",
+   "subcategory": "GLASS_HALL"
   }
  ]
 }
